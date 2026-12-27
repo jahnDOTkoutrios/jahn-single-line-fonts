@@ -89,6 +89,10 @@ The [original Offgrid SVG](https://github.com/jahnDOTkoutrios/svgfontoutliner/bl
 
 [Open the vector specimen with all 105 drawable characters](offgrid-specimen.svg)
 
+### Offgrid in use
+
+[Variable Font Animation](https://multi.jahnkoutrios.ch/) uses the variable versions of Offgrid and Offgrid Rounded to animate overlapping layers of text. [View the source on GitHub](https://github.com/jahnDOTkoutrios/variable_font_layers_animation).
+
 ## Draft Single Line Mono
 
 ![Draft Single Line Mono specimen showing the alphabet, figures, symbols and arrows](specimen.svg)
