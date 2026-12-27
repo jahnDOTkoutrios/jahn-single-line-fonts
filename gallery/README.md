@@ -41,7 +41,7 @@
   <a href="chesa-serif-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="chesa-serif-six-impressions.webp">
-      <img src="chesa-serif-tiles.webp" width="100%" alt="Chesa Serif tiles sort by colour, then return to alphabetical order">
+      <img src="chesa-serif-tiles.webp" width="100%" alt="A ripple travels out from the center of the Chesa Serif tile board">
     </picture>
   </a>
 </p>

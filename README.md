@@ -65,7 +65,7 @@ Five SVG fonts for pen plotters and vector lettering. **Work in progress** — c
   <a href="gallery/chesa-serif-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="gallery/chesa-serif-six-impressions.webp">
-      <img src="gallery/chesa-serif-tiles.webp" width="100%" alt="Chesa Serif tiles sort by colour, then return to alphabetical order">
+      <img src="gallery/chesa-serif-tiles.webp" width="100%" alt="A ripple travels out from the center of the Chesa Serif tile board">
     </picture>
   </a>
 </p>
