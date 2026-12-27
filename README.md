@@ -2,7 +2,19 @@
 
 Four single-line SVG fonts for pen plotters and vector lettering. Each path follows the centre of a stroke, so the pen or digital brush sets the weight of the letter.
 
+> **Work in progress**
+>
+> All four fonts have incomplete character sets. Check your text for missing letters, accents, punctuation and symbols before you plot or export it.
+
 **[Download all four fonts, specimens and licence](https://github.com/jahnDOTkoutrios/draft-single-line-svg/releases/latest/download/Draft-Single-Line.zip)** · [Try SVG Font Outliner](https://outline.jahnkoutrios.ch/) · [Try the Draft plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/)
+
+## Try the Draft plotter
+
+1. Unzip the download and open the [Draft plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/).
+2. Drop any one of the four **font SVGs** listed below onto the machine. You can also choose **Aa → typeface menu → Open SVG font…**.
+3. Type `Chesa 12` or your own text and choose **Draw**. To compare fonts, choose **Clear**, drop another font and draw again.
+
+Chesa Regular and Serif both appear as `250609_Chesa` in the plotter. Choose the file ending in `_REGULAR.svg` or `_SERIF.svg`. Look at the two ends of the capital **C** to see the difference.
 
 ## Use the fonts in SVG Font Outliner
 
@@ -32,7 +44,7 @@ To compare the two in the [Draft plotter](https://jahndotkoutrios.github.io/draf
 
 ![Chesa Regular and Chesa Serif side by side at the same stroke width](chesa-specimen.svg)
 
-The two Chesa files come directly from SVG Font Outliner ([Regular](https://github.com/jahnDOTkoutrios/svgfontoutliner/blob/main/250609_Chesa_REGULAR.svg) · [Serif](https://github.com/jahnDOTkoutrios/svgfontoutliner/blob/main/250609_Chesa_SERIF.svg)). They share the internal family name `250609_Chesa`. Use the filenames to tell them apart. In both files, the colon, semicolon and ellipsis have no drawn strokes.
+The Chesa glyphs come from SVG Font Outliner ([Regular](https://github.com/jahnDOTkoutrios/svgfontoutliner/blob/main/250609_Chesa_REGULAR.svg) · [Serif](https://github.com/jahnDOTkoutrios/svgfontoutliner/blob/main/250609_Chesa_SERIF.svg)). In both files, the colon, semicolon and ellipsis have no drawn strokes.
 
 ## Draft Single Line Mono
 
@@ -42,12 +54,14 @@ This is the original **Mono** drawing. The font uses 1,000 units per em and a de
 
 The named alternates include `a.ss04` and `g.ss06`. SVG Font Outliner uses the default forms and skips the globe symbol.
 
-### Make a first plot
-
-1. Unzip the download and open the [Draft plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/).
-2. Drop the Mono or Proportional font SVG on the machine. You can also choose **Aa → typeface menu → Open SVG font…**.
-3. Type a short line, such as `Draft 0123`, and choose **Draw**.
-
 ## Licence
 
-**Draft Single Line Mono, Draft Single Line Proportional Original, Chesa Regular and Chesa Serif** are free for noncommercial projects under the [Draft Single Line Noncommercial Font Licence](LICENSE). You can share noncommercial artwork made with any of the four fonts. Commercial projects and distribution of modified font files require separate permission from [jahnDOTkoutrios](https://github.com/jahnDOTkoutrios).
+All four fonts are covered by the [Draft Single Line Noncommercial Font Licence 2.0](LICENSE).
+
+- **Noncommercial projects** are free. You can share the finished work without crediting each piece.
+- **NGOs and people working on their behalf** can use the fonts free for public-benefit projects, including awareness campaigns, advocacy and donation appeals.
+- **Military use and use for right-wing politics are prohibited**, including for NGOs and noncommercial projects. The [full terms](LICENSE) describe these restrictions.
+
+Commercial use, including paid client work and products for sale, requires prior written permission. Sharing modified font files also requires separate permission. Contact [jahnDOTkoutrios](https://github.com/jahnDOTkoutrios).
+
+Licence 2.0 applies to this collection starting with [release v2.0.0](https://github.com/jahnDOTkoutrios/draft-single-line-svg/releases/tag/v2.0.0). Earlier releases include their own licence terms.
