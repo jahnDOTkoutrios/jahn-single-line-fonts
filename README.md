@@ -9,7 +9,7 @@ Eight SVG fonts for pen plotters and vector lettering. **Work in progress** — 
 
 [Draft Mono](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line.svg) · [Draft Proportional](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line-Proportional-Original.svg) · [Chesa Regular](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Chesa-Regular.svg) · [Chesa Serif](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Chesa-Serif.svg) · [Offgrid](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid.svg)
 
-Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid-Thin-Thin-Regular.svg) · [Wide](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid-Thin-Thin-Wide.svg) · [Variable](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid-Thin-Thin-Variable.svg)
+Offgrid · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid-Regular.svg) · [Wide](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid-Wide.svg) · [Variable](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid-Variable.svg)
 
 </details>
 
@@ -118,16 +118,16 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   <a href="gallery/offgrid.webp"><img src="gallery/offgrid.webp" width="48.7%" align="middle" alt="Offgrid pen plot with Offgrid over 404"></a>
 </p>
 
-**Offgrid Thin Thin Regular** · [Specimen](examples/offgrid-thin-thin-regular-characters.svg) · [A6 plot](examples/offgrid-thin-thin-regular-plot.svg)
+**Offgrid Regular** · [Specimen](examples/offgrid-regular-characters.svg) · [A6 plot](examples/offgrid-regular-plot.svg)
 
 <details>
 <summary>Play specimen</summary>
 
 <p>
-  <a href="gallery/offgrid-thin-thin-regular-tiles.webp">
+  <a href="gallery/offgrid-regular-tiles.webp">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="gallery/offgrid-thin-thin-regular-six-impressions.webp">
-      <img src="gallery/offgrid-thin-thin-regular-tiles.webp" width="100%" alt="Offgrid Thin Thin Regular tiles tilt in waves from both sides to the centre and back">
+      <source media="(prefers-reduced-motion: reduce)" srcset="gallery/offgrid-regular-six-impressions.webp">
+      <img src="gallery/offgrid-regular-tiles.webp" width="100%" alt="Offgrid Regular tiles tilt in waves from both sides to the centre and back">
     </picture>
   </a>
 </p>
@@ -135,20 +135,20 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
 </details>
 
 <p>
-  <a href="examples/offgrid-thin-thin-regular-characters.svg"><img src="examples/offgrid-thin-thin-regular-characters.svg" width="40.1%" align="middle" alt="Offgrid Thin Thin Regular character sheet"></a>
-  <a href="gallery/offgrid-thin-thin-regular.webp"><img src="gallery/offgrid-thin-thin-regular.webp" width="57.9%" align="middle" alt="Offgrid Thin Thin Regular pen plot with Offgrid over 101"></a>
+  <a href="examples/offgrid-regular-characters.svg"><img src="examples/offgrid-regular-characters.svg" width="40.1%" align="middle" alt="Offgrid Regular character sheet"></a>
+  <a href="gallery/offgrid-regular.webp"><img src="gallery/offgrid-regular.webp" width="57.9%" align="middle" alt="Offgrid Regular pen plot with Offgrid over 101"></a>
 </p>
 
-**Offgrid Thin Thin Wide** · [Specimen](examples/offgrid-thin-thin-wide-characters.svg) · [A6 plot](examples/offgrid-thin-thin-wide-plot.svg)
+**Offgrid Wide** · [Specimen](examples/offgrid-wide-characters.svg) · [A6 plot](examples/offgrid-wide-plot.svg)
 
 <details>
 <summary>Play specimen</summary>
 
 <p>
-  <a href="gallery/offgrid-thin-thin-wide-tiles.webp">
+  <a href="gallery/offgrid-wide-tiles.webp">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="gallery/offgrid-thin-thin-wide-six-impressions.webp">
-      <img src="gallery/offgrid-thin-thin-wide-tiles.webp" width="100%" alt="Purple Offgrid Thin Thin Wide tiles tilt in waves from the centre towards the top and bottom">
+      <source media="(prefers-reduced-motion: reduce)" srcset="gallery/offgrid-wide-six-impressions.webp">
+      <img src="gallery/offgrid-wide-tiles.webp" width="100%" alt="Purple Offgrid Wide tiles tilt in waves from the centre towards the top and bottom">
     </picture>
   </a>
 </p>
@@ -156,20 +156,20 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
 </details>
 
 <p>
-  <a href="examples/offgrid-thin-thin-wide-characters.svg"><img src="examples/offgrid-thin-thin-wide-characters.svg" width="40.6%" align="middle" alt="Offgrid Thin Thin Wide character sheet"></a>
-  <a href="gallery/offgrid-thin-thin-wide.webp"><img src="gallery/offgrid-thin-thin-wide.webp" width="57.4%" align="middle" alt="Offgrid Thin Thin Wide pen plot with Offgrid over 202"></a>
+  <a href="examples/offgrid-wide-characters.svg"><img src="examples/offgrid-wide-characters.svg" width="40.6%" align="middle" alt="Offgrid Wide character sheet"></a>
+  <a href="gallery/offgrid-wide.webp"><img src="gallery/offgrid-wide.webp" width="57.4%" align="middle" alt="Offgrid Wide pen plot with Offgrid over 202"></a>
 </p>
 
-**Offgrid Thin Thin Variable** · [Specimen](examples/offgrid-thin-thin-variable-characters.svg) · [A6 plot](examples/offgrid-thin-thin-variable-plot.svg) · [Compare widths](offgrid-thin-thin-specimen.svg)
+**Offgrid Variable** · [Specimen](examples/offgrid-variable-characters.svg) · [A6 plot](examples/offgrid-variable-plot.svg) · [Compare widths](offgrid-width-specimen.svg)
 
 <details>
 <summary>Play specimen</summary>
 
 <p>
-  <a href="gallery/offgrid-thin-thin-variable-tiles.webp">
+  <a href="gallery/offgrid-variable-tiles.webp">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="gallery/offgrid-thin-thin-variable-six-impressions.webp">
-      <img src="gallery/offgrid-thin-thin-variable-tiles.webp" width="100%" alt="Turquoise Offgrid Thin Thin Variable tiles flip to reverse the sequence of letter widths">
+      <source media="(prefers-reduced-motion: reduce)" srcset="gallery/offgrid-variable-six-impressions.webp">
+      <img src="gallery/offgrid-variable-tiles.webp" width="100%" alt="Turquoise Offgrid Variable tiles flip to reverse the sequence of letter widths">
     </picture>
   </a>
 </p>
@@ -177,12 +177,12 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
 </details>
 
 <p>
-  <a href="examples/offgrid-thin-thin-variable-characters.svg"><img src="examples/offgrid-thin-thin-variable-characters.svg" width="39.7%" align="middle" alt="Offgrid Thin Thin Variable character sheet"></a>
-  <a href="gallery/offgrid-thin-thin-variable.webp"><img src="gallery/offgrid-thin-thin-variable.webp" width="58.3%" align="middle" alt="Offgrid Thin Thin Variable pen plot with Offgrid over 303"></a>
+  <a href="examples/offgrid-variable-characters.svg"><img src="examples/offgrid-variable-characters.svg" width="39.7%" align="middle" alt="Offgrid Variable character sheet"></a>
+  <a href="gallery/offgrid-variable.webp"><img src="gallery/offgrid-variable.webp" width="58.3%" align="middle" alt="Offgrid Variable pen plot with Offgrid over 303"></a>
 </p>
 
 Drop a font SVG onto the [Draft plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/), type and choose **Draw**. In [SVG Font Outliner](https://outline.jahnkoutrios.ch/), use **Presets → Upload Font**.
 
-In **Offgrid Thin Thin Variable**, move the plotter’s **Width** slider from **0** (Regular) to **200** (Wide). The paired strokes stay separate as the letters widen. SVG font tools that ignore Centreline variation data open the Regular drawing.
+In **Offgrid Variable**, move the plotter’s **Width** slider from **0** (Regular) to **200** (Wide). The paired strokes stay separate as the letters widen. SVG font tools that ignore Centreline variation data open the Regular drawing.
 
 [Licence 2.0](LICENSE) permits noncommercial projects and NGO public-benefit work. Military use and use for right-wing politics are prohibited. Commercial use requires written permission.

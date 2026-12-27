@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" version="1.1">
-  <title>Offgrid Thin Thin Regular</title>
+  <title>Offgrid Regular</title>
   <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.5.0/LICENSE</metadata>
   <defs>
-    <font id="Offgrid-Thin-Thin-Regular" horiz-adv-x="1000">
-      <font-face font-family="Offgrid Thin Thin Regular" units-per-em="1000" ascent="694" descent="-200" cap-height="694" x-height="506" />
+    <font id="Offgrid-Regular" horiz-adv-x="1000">
+      <font-face font-family="Offgrid Regular" units-per-em="1000" ascent="694" descent="-200" cap-height="694" x-height="506" />
       <glyph glyph-name="u0020" unicode="&#x20;" horiz-adv-x="230"/>
       <glyph glyph-name="u0021" unicode="&#x21;" horiz-adv-x="200" d="M37.25 694L37.25 325C37.25 300.93 43.47 276.38 60.92 258.92C78.38 241.47 102.93 235.25 127 235.25L162 235.25M107.49 694L107.49 325C107.49 320.32 106.97 312.15 110.56 308.56C114.15 304.97 122.32 305.49 127 305.49L162 305.49M30 5.25L170 5.25M30 75.49L170 75.49"/>
       <glyph glyph-name="u0022" unicode="&#x22;" horiz-adv-x="358" d="M24 508L164 698M224 508L364 698"/>

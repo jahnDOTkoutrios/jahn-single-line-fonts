@@ -82,48 +82,48 @@
 
 </details>
 
-**Offgrid Thin Thin Regular** · [Specimen](../examples/offgrid-thin-thin-regular-characters.svg) · [Pen plot](offgrid-thin-thin-regular.webp) · [A6 SVG](../examples/offgrid-thin-thin-regular-plot.svg)
+**Offgrid Regular** · [Specimen](../examples/offgrid-regular-characters.svg) · [Pen plot](offgrid-regular.webp) · [A6 SVG](../examples/offgrid-regular-plot.svg)
 
 <details>
 <summary>Play specimen</summary>
 
 <p>
-  <a href="offgrid-thin-thin-regular-tiles.webp">
+  <a href="offgrid-regular-tiles.webp">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-thin-thin-regular-six-impressions.webp">
-      <img src="offgrid-thin-thin-regular-tiles.webp" width="100%" alt="Offgrid Thin Thin Regular tiles tilt in waves from both sides to the centre and back">
+      <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-regular-six-impressions.webp">
+      <img src="offgrid-regular-tiles.webp" width="100%" alt="Offgrid Regular tiles tilt in waves from both sides to the centre and back">
     </picture>
   </a>
 </p>
 
 </details>
 
-**Offgrid Thin Thin Wide** · [Specimen](../examples/offgrid-thin-thin-wide-characters.svg) · [Pen plot](offgrid-thin-thin-wide.webp) · [A6 SVG](../examples/offgrid-thin-thin-wide-plot.svg)
+**Offgrid Wide** · [Specimen](../examples/offgrid-wide-characters.svg) · [Pen plot](offgrid-wide.webp) · [A6 SVG](../examples/offgrid-wide-plot.svg)
 
 <details>
 <summary>Play specimen</summary>
 
 <p>
-  <a href="offgrid-thin-thin-wide-tiles.webp">
+  <a href="offgrid-wide-tiles.webp">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-thin-thin-wide-six-impressions.webp">
-      <img src="offgrid-thin-thin-wide-tiles.webp" width="100%" alt="Purple Offgrid Thin Thin Wide tiles tilt in waves from the centre towards the top and bottom">
+      <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-wide-six-impressions.webp">
+      <img src="offgrid-wide-tiles.webp" width="100%" alt="Purple Offgrid Wide tiles tilt in waves from the centre towards the top and bottom">
     </picture>
   </a>
 </p>
 
 </details>
 
-**Offgrid Thin Thin Variable** · [Specimen](../examples/offgrid-thin-thin-variable-characters.svg) · [Pen plot](offgrid-thin-thin-variable.webp) · [A6 SVG](../examples/offgrid-thin-thin-variable-plot.svg) · [Compare widths](../offgrid-thin-thin-specimen.svg)
+**Offgrid Variable** · [Specimen](../examples/offgrid-variable-characters.svg) · [Pen plot](offgrid-variable.webp) · [A6 SVG](../examples/offgrid-variable-plot.svg) · [Compare widths](../offgrid-width-specimen.svg)
 
 <details>
 <summary>Play specimen</summary>
 
 <p>
-  <a href="offgrid-thin-thin-variable-tiles.webp">
+  <a href="offgrid-variable-tiles.webp">
     <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-thin-thin-variable-six-impressions.webp">
-      <img src="offgrid-thin-thin-variable-tiles.webp" width="100%" alt="Turquoise Offgrid Thin Thin Variable tiles flip to reverse the sequence of letter widths">
+      <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-variable-six-impressions.webp">
+      <img src="offgrid-variable-tiles.webp" width="100%" alt="Turquoise Offgrid Variable tiles flip to reverse the sequence of letter widths">
     </picture>
   </a>
 </p>
