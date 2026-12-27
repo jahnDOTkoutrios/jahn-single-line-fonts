@@ -2,10 +2,11 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
 "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg xmlns="http://www.w3.org/2000/svg">
-  <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.0.0/LICENSE</metadata>
+  <title>Chesa Regular</title>
+  <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.3.2/LICENSE</metadata>
   <defs>
-    <font id="250609_Chesa" horiz-adv-x="1000">
-      <font-face font-family="250609_Chesa" units-per-em="1000" ascent="700" descent="-200" />
+    <font id="Chesa-Regular" horiz-adv-x="1000">
+      <font-face font-family="Chesa Regular" units-per-em="1000" ascent="700" descent="-200" />
       <glyph unicode="&#x41;" d="M252.0 266.0C291.0 221.0 336.0 198.0 387.0 198.0C439.0 198.0 485.0 221.0 524.0 260.0M46.0 10.0 388.0 700.0 730.0 10.0" horiz-adv-x="776.0" />
       <glyph unicode="&#x42;" d="M90.0 690.0V10.0M165.0 77.0C214.0 24.0 277.0 0.0 334.0 0.0C430.0 0.0 516.0 65.0 516.0 175.0C516.0 355.0 295.0 416.0 165.0 272.0M188.0 478.0C312.0 362.0 467.0 411.0 467.0 559.0C467.0 647.0 403.0 700.0 328.0 700.0C283.0 700.0 236.0 680.0 188.0 638.0" horiz-adv-x="591.0" />
       <glyph unicode="&#x43;" d="M711.0 549.0C613.0 661.0 498.0 700.0 401.0 700.0C221.0 700.0 75.0 564.0 75.0 349.0C75.0 134.0 218.0 0.0 398.0 0.0C494.0 0.0 609.0 38.0 711.0 150.0" horiz-adv-x="836.0" />

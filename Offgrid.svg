@@ -2,11 +2,11 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
 "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg xmlns="http://www.w3.org/2000/svg">
-  <title>Offgrid Rounded Single Line</title>
-  <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.2.0/LICENSE</metadata>
+  <title>Offgrid</title>
+  <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.3.2/LICENSE</metadata>
   <defs>
-    <font id="250604_Offgrid-variable_ROUNDED_SINGLE_LINE" horiz-adv-x="1000">
-      <font-face font-family="250604_Offgrid-variable_ROUNDED_SINGLE_LINE" units-per-em="1000" ascent="694" descent="-200" />
+    <font id="Offgrid" horiz-adv-x="1000">
+      <font-face font-family="Offgrid" units-per-em="1000" ascent="694" descent="-200" />
       <glyph unicode="&#x41;" d="M152.0 305.0H313.0M424.0 0.0V533.0C424.0 646.0 374.0 694.0 256.0 694.0H208.0C90.0 694.0 40.0 646.0 40.0 533.0V0.0" horiz-adv-x="464.0" />
       <glyph unicode="&#xC1;" d="" horiz-adv-x="464.0" />
       <glyph unicode="&#xC2;" d="" horiz-adv-x="464.0" />
