@@ -8,7 +8,7 @@
   <a href="draft-mono-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="draft-six-impressions.webp">
-      <img src="draft-mono-tiles.webp" width="100%" alt="Draft Mono character tiles, a diagonal wave travels across the alphabet">
+      <img src="draft-mono-tiles.webp" width="100%" alt="Draft Mono tiles trade places in blocks across rows and columns">
     </picture>
   </a>
 </p>
@@ -41,7 +41,7 @@
   <a href="chesa-serif-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="chesa-serif-six-impressions.webp">
-      <img src="chesa-serif-tiles.webp" width="100%" alt="Chesa Serif character tiles, a ripple spreads out from the central letters">
+      <img src="chesa-serif-tiles.webp" width="100%" alt="Chesa Serif tiles sort by colour, then return to alphabetical order">
     </picture>
   </a>
 </p>
@@ -52,7 +52,7 @@
   <a href="offgrid-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-six-impressions.webp">
-      <img src="offgrid-tiles.webp" width="100%" alt="Offgrid character tiles, alternating rows turn on different axes">
+      <img src="offgrid-tiles.webp" width="100%" alt="Offgrid tiles circulate along twelve interlocking tracks">
     </picture>
   </a>
 </p>

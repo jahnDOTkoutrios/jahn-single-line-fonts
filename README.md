@@ -17,7 +17,7 @@ Five SVG fonts for pen plotters and vector lettering. **Work in progress** — c
   <a href="gallery/draft-mono-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="gallery/draft-six-impressions.webp">
-      <img src="gallery/draft-mono-tiles.webp" width="100%" alt="Draft Mono character tiles, a diagonal wave travels across the alphabet">
+      <img src="gallery/draft-mono-tiles.webp" width="100%" alt="Draft Mono tiles trade places in blocks across rows and columns">
     </picture>
   </a>
 </p>
@@ -65,7 +65,7 @@ Five SVG fonts for pen plotters and vector lettering. **Work in progress** — c
   <a href="gallery/chesa-serif-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="gallery/chesa-serif-six-impressions.webp">
-      <img src="gallery/chesa-serif-tiles.webp" width="100%" alt="Chesa Serif character tiles, a ripple spreads out from the central letters">
+      <img src="gallery/chesa-serif-tiles.webp" width="100%" alt="Chesa Serif tiles sort by colour, then return to alphabetical order">
     </picture>
   </a>
 </p>
@@ -81,7 +81,7 @@ Five SVG fonts for pen plotters and vector lettering. **Work in progress** — c
   <a href="gallery/offgrid-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="gallery/offgrid-six-impressions.webp">
-      <img src="gallery/offgrid-tiles.webp" width="100%" alt="Offgrid character tiles, alternating rows turn on different axes">
+      <img src="gallery/offgrid-tiles.webp" width="100%" alt="Offgrid tiles circulate along twelve interlocking tracks">
     </picture>
   </a>
 </p>
