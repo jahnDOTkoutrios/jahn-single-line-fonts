@@ -6,7 +6,7 @@ Draft Single Line Mono, Draft Single Line Proportional, Chesa Regular, Chesa Ser
 >
 > All five fonts have incomplete character sets. Check your text for missing letters, accents, punctuation and symbols before you plot or export it.
 
-**[Download the five fonts](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [Get all nine PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [Try the plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/) · [Open Outliner](https://outline.jahnkoutrios.ch/) · [Licence](LICENSE)
+**[Download the five fonts](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [15 SVG examples](#svg-examples) · [Get all nine PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [Try the plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/) · [Open Outliner](https://outline.jahnkoutrios.ch/) · [Licence](LICENSE)
 
 ![Draft Single Line Mono on a grid of tiles with six larger tiles spelling Draft in the centre](gallery/draft-six-impressions.webp)
 
@@ -25,6 +25,22 @@ These Blender renders use the same SVG paths as the font downloads. A broad mark
 **Offgrid Rounded Single Line**
 
 ![Offgrid drawn in black over the numerals 404 in ultramarine and lime](gallery/offgrid.webp)
+
+## SVG examples
+
+[Download all 15 SVGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-SVGs.zip) or open a drawing below. To browse offline, unzip the download and open `examples/index.html`. The drawings use the original paths, so you can view them without installing a font.
+
+| Typeface | Character sheet | A6 pen plot | Six-second loop |
+| --- | --- | --- | --- |
+| Draft Single Line Mono | [![Draft Single Line Mono characters](examples/draft-mono-characters.svg)](examples/draft-mono-characters.svg) | [![Draft Single Line Mono plot](examples/draft-mono-plot.svg)](examples/draft-mono-plot.svg) | [![Draft Single Line Mono loop](examples/draft-mono-loop.svg)](examples/draft-mono-loop.svg) |
+| Draft Single Line Proportional | [![Draft Single Line Proportional characters](examples/draft-proportional-characters.svg)](examples/draft-proportional-characters.svg) | [![Draft Single Line Proportional plot](examples/draft-proportional-plot.svg)](examples/draft-proportional-plot.svg) | [![Draft Single Line Proportional loop](examples/draft-proportional-loop.svg)](examples/draft-proportional-loop.svg) |
+| Chesa Regular | [![Chesa Regular characters](examples/chesa-regular-characters.svg)](examples/chesa-regular-characters.svg) | [![Chesa Regular plot](examples/chesa-regular-plot.svg)](examples/chesa-regular-plot.svg) | [![Chesa Regular loop](examples/chesa-regular-loop.svg)](examples/chesa-regular-loop.svg) |
+| Chesa Serif | [![Chesa Serif characters](examples/chesa-serif-characters.svg)](examples/chesa-serif-characters.svg) | [![Chesa Serif plot](examples/chesa-serif-plot.svg)](examples/chesa-serif-plot.svg) | [![Chesa Serif loop](examples/chesa-serif-loop.svg)](examples/chesa-serif-loop.svg) |
+| Offgrid Rounded Single Line | [![Offgrid Rounded Single Line characters](examples/offgrid-characters.svg)](examples/offgrid-characters.svg) | [![Offgrid Rounded Single Line plot](examples/offgrid-plot.svg)](examples/offgrid-plot.svg) | [![Offgrid Rounded Single Line loop](examples/offgrid-loop.svg)](examples/offgrid-loop.svg) |
+
+The **character sheets** show every glyph with drawn strokes, including all 23 Draft Mono alternates. The **plots** match the renders above. Plot the two coloured marker layers first, then switch to a fine black pen for the name. Each layer keeps the centreline editable.
+
+The **loops** take inspiration from [Variable Font Animation](https://multi.jahnkoutrios.ch/). Three copies of the same paths change width, weight and position. Open the SVGs in a browser to see them move. With reduced motion enabled, the colours stay still.
 
 ## Try the Draft plotter
 

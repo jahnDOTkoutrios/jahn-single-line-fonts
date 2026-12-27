@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1480 1050" width="148mm" height="105mm" fill="none" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="title desc">
+  <title id="title">Chesa Regular · 123</title>
+  <desc id="desc">Two broad marker passes draw 123. A fine black pen draws Chesa over the numerals. Three independent pen layers on a landscape A6 sheet.</desc>
+  <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.2.0/LICENSE</metadata>
+  <g id="pen-1" inkscape:groupmode="layer" inkscape:label="1 Marker 12" stroke="#1953ef" stroke-width="122.870536" transform="translate(155.787523 827.124768) scale(0.691785 -0.691785)">
+    <path data-glyph="U+0031" transform="translate(0 0)" d="M228.0 700.0 35.0 542.0M230.0 617.0V10.0"/>
+    <path data-glyph="U+0032" transform="translate(448 0)" d="M504.0 10.0H71.0M76.0 53.0 451.0 456.0M474.0 498.0C474.0 611.0 383.0 700.0 272.0 700.0C159.0 700.0 70.0 611.0 70.0 498.0"/>
+  </g>
+  <g id="pen-2" inkscape:groupmode="layer" inkscape:label="2 Marker 3" stroke="#ff4826" stroke-width="122.870536" transform="translate(155.787523 827.124768) scale(0.691785 -0.691785)">
+    <path data-glyph="U+0033" transform="translate(1150 0)" d="M83.0 690.0H499.0M70.0 206.0C70.0 91.0 166.0 0.0 287.0 0.0C406.0 0.0 504.0 91.0 504.0 206.0C504.0 318.0 406.0 411.0 287.0 411.0M465.0 653.0 226.0 409.0"/>
+  </g>
+  <g id="pen-3" inkscape:groupmode="layer" inkscape:label="3 Black pen Chesa" stroke="#12171f" stroke-width="58.349016" transform="translate(99.408225 647.761618) scale(0.40789 -0.40789)">
+    <path data-glyph="U+0043" transform="translate(0 0)" d="M711.0 549.0C613.0 661.0 498.0 700.0 401.0 700.0C221.0 700.0 75.0 564.0 75.0 349.0C75.0 134.0 218.0 0.0 398.0 0.0C494.0 0.0 609.0 38.0 711.0 150.0"/>
+    <path data-glyph="U+0068" transform="translate(852 0)" d="M90.0 690.0V10.0M157.0 398.0C224.0 469.0 296.0 500.0 360.0 500.0C469.0 500.0 556.0 407.0 556.0 243.0V10.0"/>
+    <path data-glyph="U+0065" transform="translate(1509 0)" d="M152.0 284.0H455.0M523.0 284.0C523.0 442.0 407.0 500.0 304.0 500.0C165.0 500.0 70.0 394.0 70.0 250.0C70.0 107.0 169.0 0.0 297.0 0.0C339.0 0.0 383.0 11.0 427.0 35.0"/>
+    <path data-glyph="U+0073" transform="translate(2128 0)" d="M371.0 386.0C371.0 449.0 319.0 500.0 241.0 500.0C173.0 500.0 116.0 461.0 116.0 396.0C116.0 370.0 125.0 324.0 198.0 275.0L243.0 245.0C319.0 194.0 324.0 143.0 324.0 123.0C324.0 55.0 264.0 0.0 192.0 0.0C122.0 0.0 60.0 51.0 60.0 114.0"/>
+    <path data-glyph="U+0061" transform="translate(2575 0)" d="M414.0 240.0C244.0 389.0 70.0 302.0 70.0 160.0C70.0 70.0 140.0 2.0 234.0 2.0C289.0 2.0 352.0 25.0 414.0 80.0M70.0 438.0C116.0 470.0 176.0 500.0 258.0 500.0C359.0 500.0 491.0 455.0 491.0 228.0V10.0"/>
+  </g>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" width="1600" height="640" fill="none" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="title desc">
+  <title id="title">Chesa Regular · Layers</title>
+  <desc id="desc">Chesa drawn in three colours. The layers change weight and width as they move in and out of alignment in a six-second loop.</desc>
+  <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.2.0/LICENSE</metadata>
+  <style>
+    .pass { mix-blend-mode: multiply }
+    @media (prefers-reduced-motion: no-preference) {
+      #ink-1 { animation: pass1 6s cubic-bezier(.46,0,.36,1) infinite }
+      @keyframes pass1 {
+        0% { transform: translate(-36px, -18px) scaleX(1.015625); stroke-width: 53 }
+        14% { transform: translate(0px, 0px) scaleX(0.946); stroke-width: 29 }
+        28% { transform: translate(39px, -11px) scaleX(1.052); stroke-width: 58 }
+        46% { transform: translate(16px, 29px) scaleX(0.91); stroke-width: 43 }
+        62% { transform: translate(0px, 0px) scaleX(1.06); stroke-width: 31 }
+        80% { transform: translate(-48px, 12px) scaleX(1.01); stroke-width: 61 }
+        100% { transform: translate(-36px, -18px) scaleX(1.015625); stroke-width: 53 }
+      }
+      #ink-2 { animation: pass2 6s cubic-bezier(.46,0,.36,1) infinite }
+      @keyframes pass2 {
+        0% { transform: translate(35px, 18px) scaleX(0.984375); stroke-width: 53 }
+        14% { transform: translate(0px, 0px) scaleX(0.946); stroke-width: 29 }
+        28% { transform: translate(-32px, 18px) scaleX(0.936); stroke-width: 33 }
+        46% { transform: translate(-26px, -24px) scaleX(1.077); stroke-width: 65 }
+        62% { transform: translate(0px, 0px) scaleX(1.06); stroke-width: 31 }
+        80% { transform: translate(24px, -25px) scaleX(0.94); stroke-width: 43 }
+        100% { transform: translate(35px, 18px) scaleX(0.984375); stroke-width: 53 }
+      }
+      #ink-3 { animation: pass3 6s cubic-bezier(.46,0,.36,1) infinite }
+      @keyframes pass3 {
+        0% { transform: translate(0px, 0px) scaleX(1); stroke-width: 43 }
+        14% { transform: translate(0px, 0px) scaleX(0.946); stroke-width: 29 }
+        28% { transform: translate(0px, -1px) scaleX(0.98); stroke-width: 47 }
+        46% { transform: translate(0px, 4px) scaleX(1.005); stroke-width: 26 }
+        62% { transform: translate(0px, 0px) scaleX(1.06); stroke-width: 31 }
+        80% { transform: translate(8px, 9px) scaleX(0.985); stroke-width: 39 }
+        100% { transform: translate(0px, 0px) scaleX(1); stroke-width: 43 }
+      }
+    }
+  </style>
+  <path id="paper" d="M0 0H1600V640H0Z" fill="#f7f7f3"/>
+  <g transform="translate(800 320)">
+    <g id="ink-1" class="pass" transform="translate(-36 -18) scale(1.015625 1)" stroke="#ff4826" stroke-width="53">
+      <g transform="scale(0.412472 -0.412472) translate(-1614.5 -350)">
+        <path data-glyph="U+0043" transform="translate(0 0)" d="M711.0 549.0C613.0 661.0 498.0 700.0 401.0 700.0C221.0 700.0 75.0 564.0 75.0 349.0C75.0 134.0 218.0 0.0 398.0 0.0C494.0 0.0 609.0 38.0 711.0 150.0"/>
+        <path data-glyph="U+0068" transform="translate(874 0)" d="M90.0 690.0V10.0M157.0 398.0C224.0 469.0 296.0 500.0 360.0 500.0C469.0 500.0 556.0 407.0 556.0 243.0V10.0"/>
+        <path data-glyph="U+0065" transform="translate(1553 0)" d="M152.0 284.0H455.0M523.0 284.0C523.0 442.0 407.0 500.0 304.0 500.0C165.0 500.0 70.0 394.0 70.0 250.0C70.0 107.0 169.0 0.0 297.0 0.0C339.0 0.0 383.0 11.0 427.0 35.0"/>
+        <path data-glyph="U+0073" transform="translate(2194 0)" d="M371.0 386.0C371.0 449.0 319.0 500.0 241.0 500.0C173.0 500.0 116.0 461.0 116.0 396.0C116.0 370.0 125.0 324.0 198.0 275.0L243.0 245.0C319.0 194.0 324.0 143.0 324.0 123.0C324.0 55.0 264.0 0.0 192.0 0.0C122.0 0.0 60.0 51.0 60.0 114.0"/>
+        <path data-glyph="U+0061" transform="translate(2663 0)" d="M414.0 240.0C244.0 389.0 70.0 302.0 70.0 160.0C70.0 70.0 140.0 2.0 234.0 2.0C289.0 2.0 352.0 25.0 414.0 80.0M70.0 438.0C116.0 470.0 176.0 500.0 258.0 500.0C359.0 500.0 491.0 455.0 491.0 228.0V10.0"/>
+      </g>
+    </g>
+    <g id="ink-2" class="pass" transform="translate(35 18) scale(0.984375 1)" stroke="#f7ca00" stroke-width="53">
+      <g transform="scale(0.412472 -0.412472) translate(-1614.5 -350)">
+        <path data-glyph="U+0043" transform="translate(0 0)" d="M711.0 549.0C613.0 661.0 498.0 700.0 401.0 700.0C221.0 700.0 75.0 564.0 75.0 349.0C75.0 134.0 218.0 0.0 398.0 0.0C494.0 0.0 609.0 38.0 711.0 150.0"/>
+        <path data-glyph="U+0068" transform="translate(874 0)" d="M90.0 690.0V10.0M157.0 398.0C224.0 469.0 296.0 500.0 360.0 500.0C469.0 500.0 556.0 407.0 556.0 243.0V10.0"/>
+        <path data-glyph="U+0065" transform="translate(1553 0)" d="M152.0 284.0H455.0M523.0 284.0C523.0 442.0 407.0 500.0 304.0 500.0C165.0 500.0 70.0 394.0 70.0 250.0C70.0 107.0 169.0 0.0 297.0 0.0C339.0 0.0 383.0 11.0 427.0 35.0"/>
+        <path data-glyph="U+0073" transform="translate(2194 0)" d="M371.0 386.0C371.0 449.0 319.0 500.0 241.0 500.0C173.0 500.0 116.0 461.0 116.0 396.0C116.0 370.0 125.0 324.0 198.0 275.0L243.0 245.0C319.0 194.0 324.0 143.0 324.0 123.0C324.0 55.0 264.0 0.0 192.0 0.0C122.0 0.0 60.0 51.0 60.0 114.0"/>
+        <path data-glyph="U+0061" transform="translate(2663 0)" d="M414.0 240.0C244.0 389.0 70.0 302.0 70.0 160.0C70.0 70.0 140.0 2.0 234.0 2.0C289.0 2.0 352.0 25.0 414.0 80.0M70.0 438.0C116.0 470.0 176.0 500.0 258.0 500.0C359.0 500.0 491.0 455.0 491.0 228.0V10.0"/>
+      </g>
+    </g>
+    <g id="ink-3" class="pass" transform="translate(0 0) scale(1 1)" stroke="#1953ef" stroke-width="43">
+      <g transform="scale(0.412472 -0.412472) translate(-1614.5 -350)">
+        <path data-glyph="U+0043" transform="translate(0 0)" d="M711.0 549.0C613.0 661.0 498.0 700.0 401.0 700.0C221.0 700.0 75.0 564.0 75.0 349.0C75.0 134.0 218.0 0.0 398.0 0.0C494.0 0.0 609.0 38.0 711.0 150.0"/>
+        <path data-glyph="U+0068" transform="translate(874 0)" d="M90.0 690.0V10.0M157.0 398.0C224.0 469.0 296.0 500.0 360.0 500.0C469.0 500.0 556.0 407.0 556.0 243.0V10.0"/>
+        <path data-glyph="U+0065" transform="translate(1553 0)" d="M152.0 284.0H455.0M523.0 284.0C523.0 442.0 407.0 500.0 304.0 500.0C165.0 500.0 70.0 394.0 70.0 250.0C70.0 107.0 169.0 0.0 297.0 0.0C339.0 0.0 383.0 11.0 427.0 35.0"/>
+        <path data-glyph="U+0073" transform="translate(2194 0)" d="M371.0 386.0C371.0 449.0 319.0 500.0 241.0 500.0C173.0 500.0 116.0 461.0 116.0 396.0C116.0 370.0 125.0 324.0 198.0 275.0L243.0 245.0C319.0 194.0 324.0 143.0 324.0 123.0C324.0 55.0 264.0 0.0 192.0 0.0C122.0 0.0 60.0 51.0 60.0 114.0"/>
+        <path data-glyph="U+0061" transform="translate(2663 0)" d="M414.0 240.0C244.0 389.0 70.0 302.0 70.0 160.0C70.0 70.0 140.0 2.0 234.0 2.0C289.0 2.0 352.0 25.0 414.0 80.0M70.0 438.0C116.0 470.0 176.0 500.0 258.0 500.0C359.0 500.0 491.0 455.0 491.0 228.0V10.0"/>
+      </g>
+    </g>
+  </g>
+</svg>

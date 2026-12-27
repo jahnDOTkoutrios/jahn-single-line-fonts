@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" width="1600" height="640" fill="none" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="title desc">
+  <title id="title">Draft Single Line Proportional · Layers</title>
+  <desc id="desc">Draft drawn in three colours. The layers change weight and width as they move in and out of alignment in a six-second loop.</desc>
+  <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.2.0/LICENSE</metadata>
+  <style>
+    .pass { mix-blend-mode: multiply }
+    @media (prefers-reduced-motion: no-preference) {
+      #ink-1 { animation: pass1 6s cubic-bezier(.46,0,.36,1) infinite }
+      @keyframes pass1 {
+        0% { transform: translate(-36px, -18px) scaleX(1.015625); stroke-width: 62 }
+        14% { transform: translate(0px, 0px) scaleX(0.946); stroke-width: 34 }
+        28% { transform: translate(39px, -11px) scaleX(1.052); stroke-width: 68 }
+        46% { transform: translate(16px, 29px) scaleX(0.91); stroke-width: 51 }
+        62% { transform: translate(0px, 0px) scaleX(1.06); stroke-width: 36 }
+        80% { transform: translate(-48px, 12px) scaleX(1.01); stroke-width: 72 }
+        100% { transform: translate(-36px, -18px) scaleX(1.015625); stroke-width: 62 }
+      }
+      #ink-2 { animation: pass2 6s cubic-bezier(.46,0,.36,1) infinite }
+      @keyframes pass2 {
+        0% { transform: translate(35px, 18px) scaleX(0.984375); stroke-width: 62 }
+        14% { transform: translate(0px, 0px) scaleX(0.946); stroke-width: 34 }
+        28% { transform: translate(-32px, 18px) scaleX(0.936); stroke-width: 39 }
+        46% { transform: translate(-26px, -24px) scaleX(1.077); stroke-width: 77 }
+        62% { transform: translate(0px, 0px) scaleX(1.06); stroke-width: 36 }
+        80% { transform: translate(24px, -25px) scaleX(0.94); stroke-width: 51 }
+        100% { transform: translate(35px, 18px) scaleX(0.984375); stroke-width: 62 }
+      }
+      #ink-3 { animation: pass3 6s cubic-bezier(.46,0,.36,1) infinite }
+      @keyframes pass3 {
+        0% { transform: translate(0px, 0px) scaleX(1); stroke-width: 51 }
+        14% { transform: translate(0px, 0px) scaleX(0.946); stroke-width: 34 }
+        28% { transform: translate(0px, -1px) scaleX(0.98); stroke-width: 55 }
+        46% { transform: translate(0px, 4px) scaleX(1.005); stroke-width: 31 }
+        62% { transform: translate(0px, 0px) scaleX(1.06); stroke-width: 36 }
+        80% { transform: translate(8px, 9px) scaleX(0.985); stroke-width: 46 }
+        100% { transform: translate(0px, 0px) scaleX(1); stroke-width: 51 }
+      }
+    }
+  </style>
+  <path id="paper" d="M0 0H1600V640H0Z" fill="#f7f7f3"/>
+  <g transform="translate(800 320)">
+    <g id="ink-1" class="pass" transform="translate(-36 -18) scale(1.015625 1)" stroke="#ffae11" stroke-width="62">
+      <g transform="scale(0.456506 -0.456506) translate(-1510 -343)">
+        <path data-glyph="U+0044" transform="translate(0 0)" d="M119 35V665H279C504 665 587 501 587 350C587 199 504 35 279 35H119Z"/>
+        <path data-glyph="U+0072" transform="translate(726 0)" d="M117 37V433 M117 256C117 368 181 433 301 433H361"/>
+        <path data-glyph="U+0061" transform="translate(1182 0)" d="M126 376C148 425 201 449 271 449C375 449 431 395 431 306V37 M431 270 286 260C249 257 213 253 192 247C126 229 95 184 95 132C95 67 144 21 227 21C328 21 431 82 431 188"/>
+        <path data-glyph="U+0066" transform="translate(1757 0)" d="M193 37V529C193 613 240 663 332 663H407 M56 433H376"/>
+        <path data-glyph="U+0074" transform="translate(2256 0)" d="M185 588V137C185 69 220 37 286 37H367 M52 433H364"/>
+        <path data-glyph="U+002E" transform="translate(2728 0)" d="M173 54C173 72.2254 158.2254 87 140 87C121.7746 87 107 72.2254 107 54C107 35.7746 121.7746 21 140 21C158.2254 21 173 35.7746 173 54Z"/>
+      </g>
+    </g>
+    <g id="ink-2" class="pass" transform="translate(35 18) scale(0.984375 1)" stroke="#00bed4" stroke-width="62">
+      <g transform="scale(0.456506 -0.456506) translate(-1510 -343)">
+        <path data-glyph="U+0044" transform="translate(0 0)" d="M119 35V665H279C504 665 587 501 587 350C587 199 504 35 279 35H119Z"/>
+        <path data-glyph="U+0072" transform="translate(726 0)" d="M117 37V433 M117 256C117 368 181 433 301 433H361"/>
+        <path data-glyph="U+0061" transform="translate(1182 0)" d="M126 376C148 425 201 449 271 449C375 449 431 395 431 306V37 M431 270 286 260C249 257 213 253 192 247C126 229 95 184 95 132C95 67 144 21 227 21C328 21 431 82 431 188"/>
+        <path data-glyph="U+0066" transform="translate(1757 0)" d="M193 37V529C193 613 240 663 332 663H407 M56 433H376"/>
+        <path data-glyph="U+0074" transform="translate(2256 0)" d="M185 588V137C185 69 220 37 286 37H367 M52 433H364"/>
+        <path data-glyph="U+002E" transform="translate(2728 0)" d="M173 54C173 72.2254 158.2254 87 140 87C121.7746 87 107 72.2254 107 54C107 35.7746 121.7746 21 140 21C158.2254 21 173 35.7746 173 54Z"/>
+      </g>
+    </g>
+    <g id="ink-3" class="pass" transform="translate(0 0) scale(1 1)" stroke="#9746ed" stroke-width="51">
+      <g transform="scale(0.456506 -0.456506) translate(-1510 -343)">
+        <path data-glyph="U+0044" transform="translate(0 0)" d="M119 35V665H279C504 665 587 501 587 350C587 199 504 35 279 35H119Z"/>
+        <path data-glyph="U+0072" transform="translate(726 0)" d="M117 37V433 M117 256C117 368 181 433 301 433H361"/>
+        <path data-glyph="U+0061" transform="translate(1182 0)" d="M126 376C148 425 201 449 271 449C375 449 431 395 431 306V37 M431 270 286 260C249 257 213 253 192 247C126 229 95 184 95 132C95 67 144 21 227 21C328 21 431 82 431 188"/>
+        <path data-glyph="U+0066" transform="translate(1757 0)" d="M193 37V529C193 613 240 663 332 663H407 M56 433H376"/>
+        <path data-glyph="U+0074" transform="translate(2256 0)" d="M185 588V137C185 69 220 37 286 37H367 M52 433H364"/>
+        <path data-glyph="U+002E" transform="translate(2728 0)" d="M173 54C173 72.2254 158.2254 87 140 87C121.7746 87 107 72.2254 107 54C107 35.7746 121.7746 21 140 21C158.2254 21 173 35.7746 173 54Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

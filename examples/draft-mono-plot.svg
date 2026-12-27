@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1480 1050" width="148mm" height="105mm" fill="none" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="title desc">
+  <title id="title">Draft Single Line Mono · 789</title>
+  <desc id="desc">Two broad marker passes draw 789. A fine black pen draws Draft over the numerals. Three independent pen layers on a landscape A6 sheet.</desc>
+  <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.2.0/LICENSE</metadata>
+  <g id="pen-1" inkscape:groupmode="layer" inkscape:label="1 Marker 78" stroke="#06bc97" stroke-width="133.875" transform="translate(112.698413 807.222222) scale(0.634921 -0.634921)">
+    <path data-glyph="U+0037" transform="translate(0 0)" d="M106 663H512L213 37"/>
+    <path data-glyph="U+0038" transform="translate(677 0)" d="M511 190C511 283.3361 422.8001 359 314 359C205.1999 359 117 283.3361 117 190C117 96.6639 205.1999 21 314 21C422.8001 21 511 96.6639 511 190Z M496 521C496 608.261 414.5158 679 314 679C213.4842 679 132 608.261 132 521C132 433.739 213.4842 363 314 363C414.5158 363 496 433.739 496 521Z"/>
+  </g>
+  <g id="pen-2" inkscape:groupmode="layer" inkscape:label="2 Marker 9" stroke="#7141f9" stroke-width="133.875" transform="translate(112.698413 807.222222) scale(0.634921 -0.634921)">
+    <path data-glyph="U+0039" transform="translate(1354 0)" d="M516 481C516 590.3524 426.457 679 316 679C205.543 679 116 590.3524 116 481C116 371.6476 205.543 283 316 283C426.457 283 516 371.6476 516 481Z M481 369 245 37"/>
+  </g>
+  <g id="pen-3" inkscape:groupmode="layer" inkscape:label="3 Black pen Draft." stroke="#12171f" stroke-width="67.966557" transform="translate(85.177956 624.758898) scale(0.350172 -0.350172)">
+    <path data-glyph="U+0044" transform="translate(0 0)" d="M128 37V663H316C432 663 520 585 520 442V239C520 118 432 37 316 37Z"/>
+    <path data-glyph="U+0072" transform="translate(646 0)" d="M167 37V433 M167 256C167 368 231 433 351 433H521"/>
+    <path data-glyph="U+0061" transform="translate(1292 0)" d="M171 376C193 425 246 449 316 449C420 449 476 395 476 306V37 M476 270 331 260C294 257 258 253 237 247C171 229 140 184 140 132C140 67 189 21 272 21C373 21 476 82 476 188"/>
+    <path data-glyph="U+0066" transform="translate(1938 0)" d="M289 37V534C289 617 340 663 435 663H533 M96 433H521"/>
+    <path data-glyph="U+0074" transform="translate(2584 0)" d="M269 609V168C269 80 320 37 409 37H519 M85 433H519"/>
+    <path data-glyph="U+002E" transform="translate(3230 0)" d="M382 89C382 126.0031 352.0031 156 315 156C277.9969 156 248 126.0031 248 89C248 51.9969 277.9969 22 315 22C352.0031 22 382 51.9969 382 89Z"/>
+  </g>
+</svg>
