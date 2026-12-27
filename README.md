@@ -2,19 +2,46 @@
 
 Five SVG fonts for pen plotters and vector lettering. **Work in progress** — character sets are incomplete.
 
-**[Download fonts](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [10 SVG examples](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-SVGs.zip) · [Gallery](gallery/README.md) · [9 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip)
+**[Download fonts](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [10 SVGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-SVGs.zip) · [Gallery](gallery/README.md) · [9 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip)
 
 [![Draft lettering on a grid of character tiles](gallery/draft-six-impressions.webp)](gallery/README.md)
 
 ## SVG examples
 
-| Font download | Character sheet | A6 pen plot |
-| --- | --- | --- |
-| [Draft Mono](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line.svg) | [173 glyphs + 23 alternates](examples/draft-mono-characters.svg) | [Draft · 789](examples/draft-mono-plot.svg) |
-| [Draft Proportional](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line-Proportional-Original.svg) | [173 glyphs](examples/draft-proportional-characters.svg) | [Draft · 012](examples/draft-proportional-plot.svg) |
-| [Chesa Regular](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/250609_Chesa_REGULAR.svg) | [81 glyphs](examples/chesa-regular-characters.svg) | [Chesa · 123](examples/chesa-regular-plot.svg) |
-| [Chesa Serif](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/250609_Chesa_SERIF.svg) | [81 glyphs](examples/chesa-serif-characters.svg) | [Chesa · 456](examples/chesa-serif-plot.svg) |
-| [Offgrid Rounded](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/250604_Offgrid-variable_ROUNDED_SINGLE_LINE.svg) | [105 glyphs](examples/offgrid-characters.svg) | [Offgrid · 404](examples/offgrid-plot.svg) |
+**Draft Mono** · [Font](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line.svg) · [Specimen](examples/draft-mono-characters.svg) · [A6 plot](examples/draft-mono-plot.svg)
+
+<p>
+  <a href="examples/draft-mono-characters.svg"><img src="examples/draft-mono-characters.svg" width="40%" align="middle" alt="Draft Mono character sheet"></a>
+  <a href="gallery/draft-mono.webp"><img src="gallery/draft-mono.webp" width="58%" align="middle" alt="Draft Mono pen plot with Draft over 789"></a>
+</p>
+
+**Draft Proportional** · [Font](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line-Proportional-Original.svg) · [Specimen](examples/draft-proportional-characters.svg) · [A6 plot](examples/draft-proportional-plot.svg)
+
+<p>
+  <a href="examples/draft-proportional-characters.svg"><img src="examples/draft-proportional-characters.svg" width="43.5%" align="middle" alt="Draft Proportional character sheet"></a>
+  <a href="gallery/draft-proportional.webp"><img src="gallery/draft-proportional.webp" width="54.5%" align="middle" alt="Draft Proportional pen plot with Draft over 012"></a>
+</p>
+
+**Chesa Regular** · [Font](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/250609_Chesa_REGULAR.svg) · [Specimen](examples/chesa-regular-characters.svg) · [A6 plot](examples/chesa-regular-plot.svg)
+
+<p>
+  <a href="examples/chesa-regular-characters.svg"><img src="examples/chesa-regular-characters.svg" width="53.9%" align="middle" alt="Chesa Regular character sheet"></a>
+  <a href="gallery/chesa-regular.webp"><img src="gallery/chesa-regular.webp" width="44.1%" align="middle" alt="Chesa Regular pen plot with Chesa over 123"></a>
+</p>
+
+**Chesa Serif** · [Font](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/250609_Chesa_SERIF.svg) · [Specimen](examples/chesa-serif-characters.svg) · [A6 plot](examples/chesa-serif-plot.svg)
+
+<p>
+  <a href="examples/chesa-serif-characters.svg"><img src="examples/chesa-serif-characters.svg" width="53.9%" align="middle" alt="Chesa Serif character sheet"></a>
+  <a href="gallery/chesa-serif.webp"><img src="gallery/chesa-serif.webp" width="44.1%" align="middle" alt="Chesa Serif pen plot with Chesa over 456"></a>
+</p>
+
+**Offgrid Rounded** · [Font](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/250604_Offgrid-variable_ROUNDED_SINGLE_LINE.svg) · [Specimen](examples/offgrid-characters.svg) · [A6 plot](examples/offgrid-plot.svg)
+
+<p>
+  <a href="examples/offgrid-characters.svg"><img src="examples/offgrid-characters.svg" width="49.3%" align="middle" alt="Offgrid Rounded character sheet"></a>
+  <a href="gallery/offgrid.webp"><img src="gallery/offgrid.webp" width="48.7%" align="middle" alt="Offgrid Rounded pen plot with Offgrid over 404"></a>
+</p>
 
 Drop a font SVG onto the [Draft plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/), type and choose **Draw**. In [SVG Font Outliner](https://outline.jahnkoutrios.ch/), use **Presets → Upload Font**.
 
