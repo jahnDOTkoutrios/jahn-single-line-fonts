@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 590" width="1600" height="590" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title desc">
 <title id="title">Chesa Regular and Chesa Serif</title>
 <desc id="desc">Side-by-side comparison of Chesa, letter pairs and numerals drawn from both SVG fonts with equal stroke widths.</desc>
-  <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/draft-single-line-svg/blob/v2.0.0/LICENSE</metadata>
+  <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.0.0/LICENSE</metadata>
 <path d="M0 0H1600V590H0Z" fill="#f6f6f3"/>
 <path d="M800 54V536 M76 346H724 M876 346H1524" stroke="#c5cbd4" stroke-width="2"/>
 <g transform="translate(75 86) scale(0.057 -0.057)" stroke-width="63" stroke="#151b27">

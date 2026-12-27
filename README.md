@@ -1,12 +1,26 @@
-# Draft Single Line
+# Jahn Single Line Fonts
 
-Four single-line SVG fonts for pen plotters and vector lettering. Each path follows the centre of a stroke, so the pen or digital brush sets the weight of the letter.
+Draft Single Line Mono, Draft Single Line Proportional, Chesa Regular and Chesa Serif are SVG fonts for pen plotters and vector lettering. Each path follows the centre of a stroke, so the pen or digital brush sets the weight of the letter.
 
 > **Work in progress**
 >
 > All four fonts have incomplete character sets. Check your text for missing letters, accents, punctuation and symbols before you plot or export it.
 
-**[Download all four fonts, specimens and licence](https://github.com/jahnDOTkoutrios/draft-single-line-svg/releases/latest/download/Draft-Single-Line.zip)** · [Try SVG Font Outliner](https://outline.jahnkoutrios.ch/) · [Try the Draft plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/)
+**[Download the four fonts](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [Get all seven PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [Try the plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/) · [Open Outliner](https://outline.jahnkoutrios.ch/) · [Licence](LICENSE)
+
+![Draft Single Line Mono on a grid of tiles with six larger tiles spelling Draft in the centre](gallery/draft-six-impressions.webp)
+
+*Draft, from Six Impressions.* Read the six centre tiles from left to right to see ink on paper, embroidery, filament, milled aluminium, gel and laser light.
+
+## Plotted examples
+
+These Blender renders use the same SVG paths as the font downloads. A broad marker draws the coloured numerals before a fine black pen adds the lettering.
+
+| Chesa Regular | Chesa Serif |
+| --- | --- |
+| ![Chesa Regular over a blue 12 and a red 3](gallery/chesa-regular.webp) | ![Chesa Serif over a red 45 and a pink 6](gallery/chesa-serif.webp) |
+| **Draft Single Line Mono** | **Draft Single Line Proportional** |
+| ![Draft Mono over a teal 78 and a violet 9](gallery/draft-mono.webp) | ![Draft Proportional over a violet 01 and a gold 2](gallery/draft-proportional.webp) |
 
 ## Try the Draft plotter
 
@@ -23,12 +37,14 @@ Chesa Regular and Serif both appear as `250609_Chesa` in the plotter. Choose the
 3. Replace `Hello` and `World` with your text. Under **Basics**, adjust **Size** and **Space**. Try **DOT** for a dotted line or **NIB** for a pen effect.
 4. Choose **EXPORT SVG** to save your lettering as a vector drawing.
 
+## Font files
+
 | Typeface | Font file | Character set |
 | --- | --- | --- |
-| Draft Single Line Mono | [Draft-Single-Line.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/draft-single-line-svg/main/Draft-Single-Line.svg) | 174 Unicode characters including space, plus 23 named alternates |
-| Draft Single Line Proportional Original | [Draft-Single-Line-Proportional-Original.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/draft-single-line-svg/main/Draft-Single-Line-Proportional-Original.svg) | 174 Unicode characters including space |
-| Chesa Regular | [250609_Chesa_REGULAR.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/draft-single-line-svg/main/250609_Chesa_REGULAR.svg) | A–Z, a–z, numerals, selected accents and punctuation |
-| Chesa Serif | [250609_Chesa_SERIF.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/draft-single-line-svg/main/250609_Chesa_SERIF.svg) | Same character set as Chesa Regular |
+| Draft Single Line Mono | [Draft-Single-Line.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line.svg) | 174 Unicode characters including space, plus 23 named alternates |
+| Draft Single Line Proportional Original | [Draft-Single-Line-Proportional-Original.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line-Proportional-Original.svg) | 174 Unicode characters including space |
+| Chesa Regular | [250609_Chesa_REGULAR.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/250609_Chesa_REGULAR.svg) | A–Z, a–z, numerals, selected accents and punctuation |
+| Chesa Serif | [250609_Chesa_SERIF.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/250609_Chesa_SERIF.svg) | Same character set as Chesa Regular |
 
 The font files store glyphs inside an SVG `<font>` element. They can look blank in an image viewer. To see or plot the letterforms directly, open any of the specimens below. Each contains ordinary vector paths.
 
@@ -45,6 +61,18 @@ To compare the two in the [Draft plotter](https://jahndotkoutrios.github.io/draf
 ![Chesa Regular and Chesa Serif side by side at the same stroke width](chesa-specimen.svg)
 
 The Chesa glyphs come from SVG Font Outliner ([Regular](https://github.com/jahnDOTkoutrios/svgfontoutliner/blob/main/250609_Chesa_REGULAR.svg) · [Serif](https://github.com/jahnDOTkoutrios/svgfontoutliner/blob/main/250609_Chesa_SERIF.svg)). In both files, the colon, semicolon and ellipsis have no drawn strokes.
+
+### Chesa Regular
+
+![Chesa Regular character tiles with a red gel C, milled h and a cobalt embroidered e](gallery/chesa-regular-six-impressions.webp)
+
+The red gel C catches the light against a frosted tile. A ball mill cuts the h into aluminium, and blue thread forms the e.
+
+### Chesa Serif
+
+![Chesa Serif character tiles with a glowing yellow C, blue gel h and red embroidered e](gallery/chesa-serif-six-impressions.webp)
+
+Here the laser lights up the C, blue gel traces the h, and red thread picks out the serifs on the e. Each Chesa board includes all 81 characters with drawn strokes.
 
 ## Draft Single Line Mono
 
@@ -64,4 +92,4 @@ All four fonts are covered by the [Draft Single Line Noncommercial Font Licence 
 
 Commercial use, including paid client work and products for sale, requires prior written permission. Sharing modified font files also requires separate permission. Contact [jahnDOTkoutrios](https://github.com/jahnDOTkoutrios).
 
-Licence 2.0 applies to this collection starting with [release v2.0.0](https://github.com/jahnDOTkoutrios/draft-single-line-svg/releases/tag/v2.0.0). Earlier releases include their own licence terms.
+Licence 2.0 applies to this collection starting with [release v2.0.0](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/tag/v2.0.0). Earlier releases include their own licence terms.
