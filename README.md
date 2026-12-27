@@ -1,12 +1,12 @@
 # Jahn Single Line Fonts
 
-Draft Single Line Mono, Draft Single Line Proportional, Chesa Regular and Chesa Serif are SVG fonts for pen plotters and vector lettering. Each path follows the centre of a stroke, so the pen or digital brush sets the weight of the letter.
+Draft Single Line Mono, Draft Single Line Proportional, Chesa Regular, Chesa Serif and Offgrid are SVG fonts for pen plotters and vector lettering. Each path follows the centre of a stroke, so the pen or digital brush sets the weight of the letter.
 
 > **Work in progress**
 >
-> All four fonts have incomplete character sets. Check your text for missing letters, accents, punctuation and symbols before you plot or export it.
+> All five fonts have incomplete character sets. Check your text for missing letters, accents, punctuation and symbols before you plot or export it.
 
-**[Download the four fonts](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [Get all seven PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [Try the plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/) · [Open Outliner](https://outline.jahnkoutrios.ch/) · [Licence](LICENSE)
+**[Download the five fonts](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [Get all nine PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [Try the plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/) · [Open Outliner](https://outline.jahnkoutrios.ch/) · [Licence](LICENSE)
 
 ![Draft Single Line Mono on a grid of tiles with six larger tiles spelling Draft in the centre](gallery/draft-six-impressions.webp)
 
@@ -22,18 +22,22 @@ These Blender renders use the same SVG paths as the font downloads. A broad mark
 | **Draft Single Line Mono** | **Draft Single Line Proportional** |
 | ![Draft Mono over a teal 78 and a violet 9](gallery/draft-mono.webp) | ![Draft Proportional over a violet 01 and a gold 2](gallery/draft-proportional.webp) |
 
+**Offgrid Rounded Single Line**
+
+![Offgrid drawn in black over the numerals 404 in ultramarine and lime](gallery/offgrid.webp)
+
 ## Try the Draft plotter
 
 1. Unzip the download and open the [Draft plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/).
-2. Drop any one of the four **font SVGs** listed below onto the machine. You can also choose **Aa → typeface menu → Open SVG font…**.
+2. Drop any one of the five **font SVGs** listed below onto the machine. You can also choose **Aa → typeface menu → Open SVG font…**.
 3. Type `Chesa 12` or your own text and choose **Draw**. To compare fonts, choose **Clear**, drop another font and draw again.
 
 Chesa Regular and Serif both appear as `250609_Chesa` in the plotter. Choose the file ending in `_REGULAR.svg` or `_SERIF.svg`. Look at the two ends of the capital **C** to see the difference.
 
 ## Use the fonts in SVG Font Outliner
 
-1. Open [SVG Font Outliner](https://outline.jahnkoutrios.ch/). Under **Basics → Font**, select **Chesa Regular** or **Chesa Serif**. Both are built in.
-2. To use either **Draft** font or a downloaded Chesa file, unzip the collection and choose **Presets → UPLOAD FONT**. Select the font SVG from the table below. The preview changes even if the **Font** menu still shows the previous selection.
+1. Open [SVG Font Outliner](https://outline.jahnkoutrios.ch/). Under **Basics → Font**, select **Chesa Regular**, **Chesa Serif** or **Offgrid**. All three are built in.
+2. To use either **Draft** font or any downloaded font file, unzip the collection and choose **Presets → UPLOAD FONT**. Select the font SVG from the table below. The preview changes even if the **Font** menu still shows the previous selection.
 3. Replace `Hello` and `World` with your text. Under **Basics**, adjust **Size** and **Space**. Try **DOT** for a dotted line or **NIB** for a pen effect.
 4. Choose **EXPORT SVG** to save your lettering as a vector drawing.
 
@@ -45,6 +49,7 @@ Chesa Regular and Serif both appear as `250609_Chesa` in the plotter. Choose the
 | Draft Single Line Proportional Original | [Draft-Single-Line-Proportional-Original.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line-Proportional-Original.svg) | 174 Unicode characters including space |
 | Chesa Regular | [250609_Chesa_REGULAR.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/250609_Chesa_REGULAR.svg) | A–Z, a–z, numerals, selected accents and punctuation |
 | Chesa Serif | [250609_Chesa_SERIF.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/250609_Chesa_SERIF.svg) | Same character set as Chesa Regular |
+| Offgrid Rounded Single Line | [250604_Offgrid-variable_ROUNDED_SINGLE_LINE.svg](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/250604_Offgrid-variable_ROUNDED_SINGLE_LINE.svg) | 105 drawable characters, plus space |
 
 The font files store glyphs inside an SVG `<font>` element. They can look blank in an image viewer. To see or plot the letterforms directly, open any of the specimens below. Each contains ordinary vector paths.
 
@@ -74,6 +79,16 @@ The red gel C catches the light against a frosted tile. A ball mill cuts the h i
 
 Here the laser lights up the C, blue gel traces the h, and red thread picks out the serifs on the e. Each Chesa board includes all 81 characters with drawn strokes.
 
+## Offgrid Rounded Single Line
+
+![Offgrid tiles with a blue gel O, two differently made lowercase f forms and a milled g](gallery/offgrid-six-impressions.webp)
+
+The two f shapes show the same stroke paths in orange thread and cyan laser light. The blue O is gel, the g is milled aluminium and the lime d is printed filament.
+
+The [original Offgrid SVG](https://github.com/jahnDOTkoutrios/svgfontoutliner/blob/main/250604_Offgrid-variable_ROUNDED_SINGLE_LINE.svg) is a single, static drawing despite the word `variable` in its filename. It has paths for A–Z, a–z, 0–9 and 43 other characters. Of the 156 entries, 105 have strokes, one is a space and 50 have no drawing. These gaps include precomposed accented letters, several closing brackets and some arrows.
+
+[Open the vector specimen with all 105 drawable characters](offgrid-specimen.svg)
+
 ## Draft Single Line Mono
 
 ![Draft Single Line Mono specimen showing the alphabet, figures, symbols and arrows](specimen.svg)
@@ -84,7 +99,7 @@ The named alternates include `a.ss04` and `g.ss06`. SVG Font Outliner uses the d
 
 ## Licence
 
-All four fonts are covered by the [Draft Single Line Noncommercial Font Licence 2.0](LICENSE).
+All five fonts are covered by the [Draft Single Line Noncommercial Font Licence 2.0](LICENSE).
 
 - **Noncommercial projects** are free. You can share the finished work without crediting each piece.
 - **NGOs and people working on their behalf** can use the fonts free for public-benefit projects, including awareness campaigns, advocacy and donation appeals.
@@ -92,4 +107,4 @@ All four fonts are covered by the [Draft Single Line Noncommercial Font Licence 
 
 Commercial use, including paid client work and products for sale, requires prior written permission. Sharing modified font files also requires separate permission. Contact [jahnDOTkoutrios](https://github.com/jahnDOTkoutrios).
 
-Licence 2.0 applies to this collection starting with [release v2.0.0](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/tag/v2.0.0). Earlier releases include their own licence terms.
+Licence 2.0 applies to this collection starting with [release v2.0.0](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/tag/v2.0.0). Offgrid joined the collection under the same terms in [v2.2.0](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/tag/v2.2.0). Earlier releases include their own licence terms.
