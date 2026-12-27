@@ -1,6 +1,6 @@
 # Jahn Single Line Fonts
 
-[Fonts and SVGs](../README.md) · [16 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [8 MP4s](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Tile-Loops.zip)
+[Fonts and SVGs](../README.md) · [16 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [8 MP4s](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Tile-Loops.zip) · [Play together](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-All-Eight.mp4)
 
 **Draft Mono** · [Specimen](../specimen.svg) · [Pen plot](draft-mono.webp) · [A6 SVG](../examples/draft-mono-plot.svg)
 
@@ -8,7 +8,7 @@
   <a href="draft-mono-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="draft-six-impressions.webp">
-      <img src="draft-mono-tiles.webp" width="100%" alt="Draft Mono tiles trade places in blocks across rows and columns">
+      <img src="draft-mono-tiles.webp" width="100%" alt="Draft Mono tiles tilt from left to right as Mirror Loom letters catch the light and the dot blinks">
     </picture>
   </a>
 </p>
@@ -19,7 +19,7 @@
   <a href="draft-proportional-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="draft-proportional-six-impressions.webp">
-      <img src="draft-proportional-tiles.webp" width="100%" alt="Draft Proportional character tiles, two waves fold in towards the name">
+      <img src="draft-proportional-tiles.webp" width="100%" alt="Draft Proportional tiles tilt outwards from the centre, passing light across the Mirror Loom letters">
     </picture>
   </a>
 </p>
@@ -30,7 +30,7 @@
   <a href="chesa-regular-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="chesa-regular-six-impressions.webp">
-      <img src="chesa-regular-tiles.webp" width="100%" alt="Chesa Regular tiles slide into the space left by the question mark and solve the puzzle">
+      <img src="chesa-regular-tiles.webp" width="100%" alt="Chesa Regular in marker on pale concrete tiles that tilt in pairs">
     </picture>
   </a>
 </p>
@@ -41,7 +41,7 @@
   <a href="chesa-serif-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="chesa-serif-six-impressions.webp">
-      <img src="chesa-serif-tiles.webp" width="100%" alt="A ripple travels out from the center of the Chesa Serif tile board">
+      <img src="chesa-serif-tiles.webp" width="100%" alt="Chesa Serif in black and white marker on concrete tiles that tilt by column, then by row">
     </picture>
   </a>
 </p>
@@ -52,7 +52,7 @@
   <a href="offgrid-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-six-impressions.webp">
-      <img src="offgrid-tiles.webp" width="100%" alt="Offgrid tiles circulate along twelve interlocking tracks">
+      <img src="offgrid-tiles.webp" width="100%" alt="Offgrid tiles with orange and black letters tilt from left to right in alternating rows">
     </picture>
   </a>
 </p>
@@ -63,7 +63,7 @@
   <a href="offgrid-thin-thin-regular-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-thin-thin-regular-six-impressions.webp">
-      <img src="offgrid-thin-thin-regular-tiles.webp" width="100%" alt="Two waves tilt the Offgrid Thin Thin Regular tiles in opposite directions">
+      <img src="offgrid-thin-thin-regular-tiles.webp" width="100%" alt="Offgrid Thin Thin Regular tiles tilt in waves from both sides to the centre and back">
     </picture>
   </a>
 </p>
@@ -74,7 +74,7 @@
   <a href="offgrid-thin-thin-wide-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-thin-thin-wide-six-impressions.webp">
-      <img src="offgrid-thin-thin-wide-tiles.webp" width="100%" alt="Offgrid Thin Thin Wide tiles trade places in pairs and return to reading order">
+      <img src="offgrid-thin-thin-wide-tiles.webp" width="100%" alt="Purple Offgrid Thin Thin Wide tiles tilt in waves from the centre towards the top and bottom">
     </picture>
   </a>
 </p>
@@ -85,7 +85,7 @@
   <a href="offgrid-thin-thin-variable-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-thin-thin-variable-six-impressions.webp">
-      <img src="offgrid-thin-thin-variable-tiles.webp" width="100%" alt="Offgrid Thin Thin Variable tiles flip to reverse the progression from narrow to wide">
+      <img src="offgrid-thin-thin-variable-tiles.webp" width="100%" alt="Turquoise Offgrid Thin Thin Variable tiles flip to reverse the sequence of letter widths">
     </picture>
   </a>
 </p>
