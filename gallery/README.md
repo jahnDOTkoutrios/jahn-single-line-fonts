@@ -30,7 +30,7 @@
   <a href="chesa-regular-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="chesa-regular-six-impressions.webp">
-      <img src="chesa-regular-tiles.webp" width="100%" alt="Chesa Regular character tiles, tiles somersault in a diagonal cascade">
+      <img src="chesa-regular-tiles.webp" width="100%" alt="Chesa Regular tiles slide into the space left by the question mark and solve the puzzle">
     </picture>
   </a>
 </p>

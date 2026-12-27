@@ -49,7 +49,7 @@ Five SVG fonts for pen plotters and vector lettering. **Work in progress** — c
   <a href="gallery/chesa-regular-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="gallery/chesa-regular-six-impressions.webp">
-      <img src="gallery/chesa-regular-tiles.webp" width="100%" alt="Chesa Regular character tiles, tiles somersault in a diagonal cascade">
+      <img src="gallery/chesa-regular-tiles.webp" width="100%" alt="Chesa Regular tiles slide into the space left by the question mark and solve the puzzle">
     </picture>
   </a>
 </p>
