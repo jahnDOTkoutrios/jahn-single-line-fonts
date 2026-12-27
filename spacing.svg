@@ -2,7 +2,7 @@
 <title id="title">Draft Single Line spacing comparison</title>
 <desc id="desc">Minimum WiFi 11 drawn in Mono and Proportional Original at the same size and stroke width. The proportional line ends earlier because narrow letters take less space.</desc>
   <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.0.0/LICENSE</metadata>
-<path d="M0 0H1600V582H0Z" fill="#f6f6f3"/>
+<path d="M0 0H1600V582H0Z" fill="#fafafa"/>
 <path d="M76 291H1524" stroke="#c5cbd4" stroke-width="2"/>
 <g transform="translate(68 88) scale(0.057 -0.057)" stroke-width="63" stroke="#185ad7">
   <path transform="translate(0 0)" d="M90 37V663H108L302 212H323L522 663H540V37"/>

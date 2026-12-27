@@ -2,7 +2,7 @@
   <title id="title">Offgrid</title>
   <desc id="desc">All 105 drawn Unicode characters from Offgrid. Each glyph is an individual vector path.</desc>
   <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.3.2/LICENSE</metadata>
-  <path id="paper" d="M0 0H1600V1053H0Z" fill="#f7f7f3"/>
+  <path id="paper" d="M0 0H1600V1053H0Z" fill="#fafafa"/>
   <g id="family" stroke="#131b29" stroke-width="67.307692" transform="translate(75.93 83) scale(0.052 -0.052)">
     <path data-glyph="U+004F" transform="translate(0 0)" d="M398.0 -16.0C599.0 -16.0 761.0 146.0 761.0 347.0C761.0 549.0 599.0 710.0 398.0 710.0C197.0 710.0 35.0 549.0 35.0 347.0C35.0 146.0 197.0 -16.0 398.0 -16.0Z"/>
     <path data-glyph="U+0066" transform="translate(871 0)" d="M40.0 431.0V0.0M241.0 506.0H128.0M261.0 694.0H191.0C85.0 694.0 40.0 649.0 40.0 543.0V496.0"/>

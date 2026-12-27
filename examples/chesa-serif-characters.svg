@@ -2,7 +2,7 @@
   <title id="title">Chesa Serif</title>
   <desc id="desc">All 81 drawn Unicode characters from Chesa Serif. Each glyph is an individual vector path.</desc>
   <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.2.0/LICENSE</metadata>
-  <path id="paper" d="M0 0H1600V873H0Z" fill="#f7f7f3"/>
+  <path id="paper" d="M0 0H1600V873H0Z" fill="#fafafa"/>
   <g id="family" stroke="#131b29" stroke-width="67.307692" transform="translate(74.89 83) scale(0.052 -0.052)">
     <path data-glyph="U+0043" transform="translate(0 0)" d="M691.0 549.0C593.0 661.0 478.0 700.0 381.0 700.0C201.0 700.0 55.0 564.0 55.0 349.0C55.0 134.0 198.0 0.0 378.0 0.0C474.0 0.0 589.0 38.0 691.0 150.0M635.0 529.0 747.0 569.0M747.0 130.0 635.0 170.0"/>
     <path data-glyph="U+0068" transform="translate(911 0)" d="M88.0 690.0V10.0M155.0 398.0C222.0 469.0 294.0 500.0 358.0 500.0C467.0 500.0 554.0 407.0 554.0 243.0V10.0M144.0 690.0H32.0M144.0 10.0H32.0M610.0 10.0H498.0"/>

@@ -2,7 +2,7 @@
   <title id="title">Draft Single Line Mono</title>
   <desc id="desc">All 173 drawn Unicode characters and 23 named alternates from Draft Single Line Mono. Each glyph is an individual vector path.</desc>
   <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.2.0/LICENSE</metadata>
-  <path id="paper" d="M0 0H1600V1537H0Z" fill="#f7f7f3"/>
+  <path id="paper" d="M0 0H1600V1537H0Z" fill="#fafafa"/>
   <g id="family" stroke="#131b29" stroke-width="67.307692" transform="translate(71.094 83) scale(0.052 -0.052)">
     <path data-glyph="U+0044" transform="translate(0 0)" d="M128 37V663H316C432 663 520 585 520 442V239C520 118 432 37 316 37Z"/>
     <path data-glyph="U+0072" transform="translate(654 0)" d="M167 37V433 M167 256C167 368 231 433 351 433H521"/>

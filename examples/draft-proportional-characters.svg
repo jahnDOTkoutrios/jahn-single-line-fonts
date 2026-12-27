@@ -2,7 +2,7 @@
   <title id="title">Draft Single Line Proportional</title>
   <desc id="desc">All 173 drawn Unicode characters from Draft Single Line Proportional. Each glyph is an individual vector path.</desc>
   <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.2.0/LICENSE</metadata>
-  <path id="paper" d="M0 0H1600V1337H0Z" fill="#f7f7f3"/>
+  <path id="paper" d="M0 0H1600V1337H0Z" fill="#fafafa"/>
   <g id="family" stroke="#131b29" stroke-width="67.307692" transform="translate(71.562 83) scale(0.052 -0.052)">
     <path data-glyph="U+0044" transform="translate(0 0)" d="M119 35V665H279C504 665 587 501 587 350C587 199 504 35 279 35H119Z"/>
     <path data-glyph="U+0072" transform="translate(712 0)" d="M117 37V433 M117 256C117 368 181 433 301 433H361"/>

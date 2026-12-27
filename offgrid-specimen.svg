@@ -2,7 +2,7 @@
 <title id="title">Offgrid</title>
 <desc id="desc">All 105 drawable characters from the SVG font, including the Latin alphabet, figures, punctuation, selected arrows, shapes and accent marks.</desc>
   <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.3.2/LICENSE</metadata>
-<path d="M0 0H1600V1030H0Z" fill="#f6f6f3"/>
+<path d="M0 0H1600V1030H0Z" fill="#fafafa"/>
 <path d="M76 443H1524" stroke="#c5cbd4" stroke-width="2"/>
 <g transform="translate(56 322) scale(0.35 -0.35)" stroke-width="47" stroke="#151b27">
   <path transform="translate(0 0)" d="M398.0 -16.0C599.0 -16.0 761.0 146.0 761.0 347.0C761.0 549.0 599.0 710.0 398.0 710.0C197.0 710.0 35.0 549.0 35.0 347.0C35.0 146.0 197.0 -16.0 398.0 -16.0Z"/>

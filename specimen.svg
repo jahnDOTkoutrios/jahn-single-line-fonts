@@ -2,7 +2,7 @@
 <title id="title">Draft Single Line</title>
 <desc id="desc">Mono. Single-line lettering with uppercase and lowercase letters, numerals and symbols, drawn with the paths in the SVG font.</desc>
   <metadata>Copyright © 2026 jahnDOTkoutrios. Draft Single Line Noncommercial Font Licence 2.0. https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/blob/v2.0.0/LICENSE</metadata>
-<path d="M0 0H1600V934H0Z" fill="#f6f6f3"/>
+<path d="M0 0H1600V934H0Z" fill="#fafafa"/>
 <g transform="translate(48 421) scale(0.416 -0.416)" stroke-width="48">
   <path transform="translate(0 0)" stroke="#151b27" d="M128 37V663H316C432 663 520 585 520 442V239C520 118 432 37 316 37Z"/>
   <path transform="translate(630 0)" stroke="#8643ce" d="M167 37V433 M167 256C167 368 231 433 351 433H521"/>
