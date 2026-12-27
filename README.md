@@ -19,7 +19,7 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   <a href="gallery/draft-mono-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="gallery/draft-six-impressions.webp">
-      <img src="gallery/draft-mono-tiles.webp" width="100%" alt="Draft Mono tiles tilt from left to right as Mirror Loom letters catch the light and the dot blinks">
+      <img src="gallery/draft-mono-tiles.webp" width="100%" alt="The Draft Mono tiles tilt from left to right and the dot after Draft blinks">
     </picture>
   </a>
 </p>
@@ -35,7 +35,7 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   <a href="gallery/draft-proportional-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="gallery/draft-proportional-six-impressions.webp">
-      <img src="gallery/draft-proportional-tiles.webp" width="100%" alt="Draft Proportional tiles tilt outwards from the centre, passing light across the Mirror Loom letters">
+      <img src="gallery/draft-proportional-tiles.webp" width="100%" alt="A wave moves out from the centre of the light Draft Proportional board">
     </picture>
   </a>
 </p>
@@ -51,7 +51,7 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   <a href="gallery/chesa-regular-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="gallery/chesa-regular-six-impressions.webp">
-      <img src="gallery/chesa-regular-tiles.webp" width="100%" alt="Chesa Regular in marker on pale concrete tiles that tilt in pairs">
+      <img src="gallery/chesa-regular-tiles.webp" width="100%" alt="The question mark drops away and the Chesa Regular tiles slide into the empty space before the puzzle solves itself">
     </picture>
   </a>
 </p>
@@ -67,7 +67,7 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   <a href="gallery/chesa-serif-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="gallery/chesa-serif-six-impressions.webp">
-      <img src="gallery/chesa-serif-tiles.webp" width="100%" alt="Chesa Serif in black and white marker on concrete tiles that tilt by column, then by row">
+      <img src="gallery/chesa-serif-tiles.webp" width="100%" alt="A ripple spreads from the centre of the multicolour Chesa Serif board">
     </picture>
   </a>
 </p>

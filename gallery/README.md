@@ -8,7 +8,7 @@
   <a href="draft-mono-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="draft-six-impressions.webp">
-      <img src="draft-mono-tiles.webp" width="100%" alt="Draft Mono tiles tilt from left to right as Mirror Loom letters catch the light and the dot blinks">
+      <img src="draft-mono-tiles.webp" width="100%" alt="The Draft Mono tiles tilt from left to right and the dot after Draft blinks">
     </picture>
   </a>
 </p>
@@ -19,7 +19,7 @@
   <a href="draft-proportional-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="draft-proportional-six-impressions.webp">
-      <img src="draft-proportional-tiles.webp" width="100%" alt="Draft Proportional tiles tilt outwards from the centre, passing light across the Mirror Loom letters">
+      <img src="draft-proportional-tiles.webp" width="100%" alt="A wave moves out from the centre of the light Draft Proportional board">
     </picture>
   </a>
 </p>
@@ -30,7 +30,7 @@
   <a href="chesa-regular-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="chesa-regular-six-impressions.webp">
-      <img src="chesa-regular-tiles.webp" width="100%" alt="Chesa Regular in marker on pale concrete tiles that tilt in pairs">
+      <img src="chesa-regular-tiles.webp" width="100%" alt="The question mark drops away and the Chesa Regular tiles slide into the empty space before the puzzle solves itself">
     </picture>
   </a>
 </p>
@@ -41,7 +41,7 @@
   <a href="chesa-serif-tiles.webp">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="chesa-serif-six-impressions.webp">
-      <img src="chesa-serif-tiles.webp" width="100%" alt="Chesa Serif in black and white marker on concrete tiles that tilt by column, then by row">
+      <img src="chesa-serif-tiles.webp" width="100%" alt="A ripple spreads from the centre of the multicolour Chesa Serif board">
     </picture>
   </a>
 </p>
