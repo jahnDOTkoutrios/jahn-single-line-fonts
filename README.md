@@ -2,8 +2,6 @@
 
 Five SVG fonts for pen plotters and vector lettering. **Work in progress** — character sets are incomplete.
 
-**[Download fonts](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [10 SVGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-SVGs.zip) · [Gallery](gallery/README.md) · [9 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip)
-
 <p>
   <a href="gallery/draft-six-impressions.webp"><img src="gallery/draft-six-impressions.webp" width="49%" alt="Draft Mono character tiles"></a>
   <a href="gallery/chesa-regular-six-impressions.webp"><img src="gallery/chesa-regular-six-impressions.webp" width="49%" alt="Chesa Regular character tiles"></a><br>
@@ -11,37 +9,46 @@ Five SVG fonts for pen plotters and vector lettering. **Work in progress** — c
   <a href="gallery/offgrid-six-impressions.webp"><img src="gallery/offgrid-six-impressions.webp" width="49%" alt="Offgrid character tiles"></a>
 </p>
 
+<details>
+<summary>Files</summary>
+
+**[All five fonts (ZIP)](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [10 SVGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-SVGs.zip) · [Gallery](gallery/README.md) · [9 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip)
+
+[Draft Mono](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line.svg) · [Draft Proportional](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line-Proportional-Original.svg) · [Chesa Regular](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Chesa-Regular.svg) · [Chesa Serif](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Chesa-Serif.svg) · [Offgrid](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid.svg)
+
+</details>
+
 ## SVG examples
 
-**Draft Mono** · [Font](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line.svg) · [Specimen](examples/draft-mono-characters.svg) · [A6 plot](examples/draft-mono-plot.svg)
+**Draft Mono** · [Specimen](examples/draft-mono-characters.svg) · [A6 plot](examples/draft-mono-plot.svg)
 
 <p>
   <a href="examples/draft-mono-characters.svg"><img src="examples/draft-mono-characters.svg" width="40%" align="middle" alt="Draft Mono character sheet"></a>
   <a href="gallery/draft-mono.webp"><img src="gallery/draft-mono.webp" width="58%" align="middle" alt="Draft Mono pen plot with Draft over 789"></a>
 </p>
 
-**Draft Proportional** · [Font](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line-Proportional-Original.svg) · [Specimen](examples/draft-proportional-characters.svg) · [A6 plot](examples/draft-proportional-plot.svg)
+**Draft Proportional** · [Specimen](examples/draft-proportional-characters.svg) · [A6 plot](examples/draft-proportional-plot.svg)
 
 <p>
   <a href="examples/draft-proportional-characters.svg"><img src="examples/draft-proportional-characters.svg" width="43.5%" align="middle" alt="Draft Proportional character sheet"></a>
   <a href="gallery/draft-proportional.webp"><img src="gallery/draft-proportional.webp" width="54.5%" align="middle" alt="Draft Proportional pen plot with Draft over 012"></a>
 </p>
 
-**Chesa Regular** · [Font](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Chesa-Regular.svg) · [Specimen](examples/chesa-regular-characters.svg) · [A6 plot](examples/chesa-regular-plot.svg)
+**Chesa Regular** · [Specimen](examples/chesa-regular-characters.svg) · [A6 plot](examples/chesa-regular-plot.svg)
 
 <p>
   <a href="examples/chesa-regular-characters.svg"><img src="examples/chesa-regular-characters.svg" width="53.9%" align="middle" alt="Chesa Regular character sheet"></a>
   <a href="gallery/chesa-regular.webp"><img src="gallery/chesa-regular.webp" width="44.1%" align="middle" alt="Chesa Regular pen plot with Chesa over 123"></a>
 </p>
 
-**Chesa Serif** · [Font](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Chesa-Serif.svg) · [Specimen](examples/chesa-serif-characters.svg) · [A6 plot](examples/chesa-serif-plot.svg)
+**Chesa Serif** · [Specimen](examples/chesa-serif-characters.svg) · [A6 plot](examples/chesa-serif-plot.svg)
 
 <p>
   <a href="examples/chesa-serif-characters.svg"><img src="examples/chesa-serif-characters.svg" width="53.9%" align="middle" alt="Chesa Serif character sheet"></a>
   <a href="gallery/chesa-serif.webp"><img src="gallery/chesa-serif.webp" width="44.1%" align="middle" alt="Chesa Serif pen plot with Chesa over 456"></a>
 </p>
 
-**Offgrid** · [Font](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid.svg) · [Specimen](examples/offgrid-characters.svg) · [A6 plot](examples/offgrid-plot.svg)
+**Offgrid** · [Specimen](examples/offgrid-characters.svg) · [A6 plot](examples/offgrid-plot.svg)
 
 <p>
   <a href="examples/offgrid-characters.svg"><img src="examples/offgrid-characters.svg" width="49.3%" align="middle" alt="Offgrid character sheet"></a>
