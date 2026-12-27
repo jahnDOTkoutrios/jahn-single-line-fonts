@@ -1,6 +1,6 @@
 # Jahn Single Line Fonts
 
-[Fonts and SVGs](../README.md) · [10 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [5 MP4s](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Tile-Loops.zip)
+[Fonts and SVGs](../README.md) · [16 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [8 MP4s](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Tile-Loops.zip)
 
 **Draft Mono** · [Specimen](../specimen.svg) · [Pen plot](draft-mono.webp) · [A6 SVG](../examples/draft-mono-plot.svg)
 
@@ -53,6 +53,39 @@
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-six-impressions.webp">
       <img src="offgrid-tiles.webp" width="100%" alt="Offgrid tiles circulate along twelve interlocking tracks">
+    </picture>
+  </a>
+</p>
+
+**Offgrid Thin Thin Regular** · [Specimen](../examples/offgrid-thin-thin-regular-characters.svg) · [Pen plot](offgrid-thin-thin-regular.webp) · [A6 SVG](../examples/offgrid-thin-thin-regular-plot.svg)
+
+<p>
+  <a href="offgrid-thin-thin-regular-tiles.webp">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-thin-thin-regular-six-impressions.webp">
+      <img src="offgrid-thin-thin-regular-tiles.webp" width="100%" alt="Two waves tilt the Offgrid Thin Thin Regular tiles in opposite directions">
+    </picture>
+  </a>
+</p>
+
+**Offgrid Thin Thin Wide** · [Specimen](../examples/offgrid-thin-thin-wide-characters.svg) · [Pen plot](offgrid-thin-thin-wide.webp) · [A6 SVG](../examples/offgrid-thin-thin-wide-plot.svg)
+
+<p>
+  <a href="offgrid-thin-thin-wide-tiles.webp">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-thin-thin-wide-six-impressions.webp">
+      <img src="offgrid-thin-thin-wide-tiles.webp" width="100%" alt="Offgrid Thin Thin Wide tiles trade places in pairs and return to reading order">
+    </picture>
+  </a>
+</p>
+
+**Offgrid Thin Thin Variable** · [Specimen](../examples/offgrid-thin-thin-variable-characters.svg) · [Pen plot](offgrid-thin-thin-variable.webp) · [A6 SVG](../examples/offgrid-thin-thin-variable-plot.svg) · [Compare widths](../offgrid-thin-thin-specimen.svg)
+
+<p>
+  <a href="offgrid-thin-thin-variable-tiles.webp">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="offgrid-thin-thin-variable-six-impressions.webp">
+      <img src="offgrid-thin-thin-variable-tiles.webp" width="100%" alt="Offgrid Thin Thin Variable tiles flip to reverse the progression from narrow to wide">
     </picture>
   </a>
 </p>

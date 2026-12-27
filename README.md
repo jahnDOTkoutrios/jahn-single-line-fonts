@@ -1,13 +1,15 @@
 # Jahn Single Line Fonts
 
-Five SVG fonts for pen plotters and vector lettering. **Work in progress** — character sets are incomplete.
+Eight SVG fonts for pen plotters and vector lettering. **Work in progress** — character sets are incomplete.
 
 <details>
 <summary>Files</summary>
 
-**[All five fonts (ZIP)](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [10 SVGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-SVGs.zip) · [Gallery](gallery/README.md) · [10 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [5 MP4s](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Tile-Loops.zip)
+**[All eight fonts (ZIP)](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [16 SVGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-SVGs.zip) · [Gallery](gallery/README.md) · [16 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [8 MP4s](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Tile-Loops.zip)
 
 [Draft Mono](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line.svg) · [Draft Proportional](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line-Proportional-Original.svg) · [Chesa Regular](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Chesa-Regular.svg) · [Chesa Serif](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Chesa-Serif.svg) · [Offgrid](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid.svg)
+
+Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid-Thin-Thin-Regular.svg) · [Wide](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid-Thin-Thin-Wide.svg) · [Variable](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid-Thin-Thin-Variable.svg)
 
 </details>
 
@@ -91,6 +93,56 @@ Five SVG fonts for pen plotters and vector lettering. **Work in progress** — c
   <a href="gallery/offgrid.webp"><img src="gallery/offgrid.webp" width="48.7%" align="middle" alt="Offgrid pen plot with Offgrid over 404"></a>
 </p>
 
+**Offgrid Thin Thin Regular** · [Specimen](examples/offgrid-thin-thin-regular-characters.svg) · [A6 plot](examples/offgrid-thin-thin-regular-plot.svg)
+
+<p>
+  <a href="gallery/offgrid-thin-thin-regular-tiles.webp">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="gallery/offgrid-thin-thin-regular-six-impressions.webp">
+      <img src="gallery/offgrid-thin-thin-regular-tiles.webp" width="100%" alt="Two waves tilt the Offgrid Thin Thin Regular tiles in opposite directions">
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="examples/offgrid-thin-thin-regular-characters.svg"><img src="examples/offgrid-thin-thin-regular-characters.svg" width="40.1%" align="middle" alt="Offgrid Thin Thin Regular character sheet"></a>
+  <a href="gallery/offgrid-thin-thin-regular.webp"><img src="gallery/offgrid-thin-thin-regular.webp" width="57.9%" align="middle" alt="Offgrid Thin Thin Regular pen plot with Offgrid over 101"></a>
+</p>
+
+**Offgrid Thin Thin Wide** · [Specimen](examples/offgrid-thin-thin-wide-characters.svg) · [A6 plot](examples/offgrid-thin-thin-wide-plot.svg)
+
+<p>
+  <a href="gallery/offgrid-thin-thin-wide-tiles.webp">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="gallery/offgrid-thin-thin-wide-six-impressions.webp">
+      <img src="gallery/offgrid-thin-thin-wide-tiles.webp" width="100%" alt="Offgrid Thin Thin Wide tiles trade places in pairs and return to reading order">
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="examples/offgrid-thin-thin-wide-characters.svg"><img src="examples/offgrid-thin-thin-wide-characters.svg" width="40.6%" align="middle" alt="Offgrid Thin Thin Wide character sheet"></a>
+  <a href="gallery/offgrid-thin-thin-wide.webp"><img src="gallery/offgrid-thin-thin-wide.webp" width="57.4%" align="middle" alt="Offgrid Thin Thin Wide pen plot with Offgrid over 202"></a>
+</p>
+
+**Offgrid Thin Thin Variable** · [Specimen](examples/offgrid-thin-thin-variable-characters.svg) · [A6 plot](examples/offgrid-thin-thin-variable-plot.svg) · [Compare widths](offgrid-thin-thin-specimen.svg)
+
+<p>
+  <a href="gallery/offgrid-thin-thin-variable-tiles.webp">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="gallery/offgrid-thin-thin-variable-six-impressions.webp">
+      <img src="gallery/offgrid-thin-thin-variable-tiles.webp" width="100%" alt="Offgrid Thin Thin Variable tiles flip to reverse the progression from narrow to wide">
+    </picture>
+  </a>
+</p>
+
+<p>
+  <a href="examples/offgrid-thin-thin-variable-characters.svg"><img src="examples/offgrid-thin-thin-variable-characters.svg" width="39.7%" align="middle" alt="Offgrid Thin Thin Variable character sheet"></a>
+  <a href="gallery/offgrid-thin-thin-variable.webp"><img src="gallery/offgrid-thin-thin-variable.webp" width="58.3%" align="middle" alt="Offgrid Thin Thin Variable pen plot with Offgrid over 303"></a>
+</p>
+
 Drop a font SVG onto the [Draft plotter](https://jahndotkoutrios.github.io/draft-single-line-pages/), type and choose **Draw**. In [SVG Font Outliner](https://outline.jahnkoutrios.ch/), use **Presets → Upload Font**.
+
+In **Offgrid Thin Thin Variable**, move the plotter’s **Width** slider from **0** (Regular) to **200** (Wide). The paired strokes stay separate as the letters widen. SVG font tools that ignore Centreline variation data open the Regular drawing.
 
 [Licence 2.0](LICENSE) permits noncommercial projects and NGO public-benefit work. Military use and use for right-wing politics are prohibited. Commercial use requires written permission.
