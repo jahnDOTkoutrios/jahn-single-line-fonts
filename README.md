@@ -15,6 +15,9 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
 
 **Draft Mono** · [Specimen](examples/draft-mono-characters.svg) · [A6 plot](examples/draft-mono-plot.svg)
 
+<details>
+<summary>Play specimen</summary>
+
 <p>
   <a href="gallery/draft-mono-tiles.webp">
     <picture>
@@ -24,12 +27,17 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   </a>
 </p>
 
+</details>
+
 <p>
   <a href="examples/draft-mono-characters.svg"><img src="examples/draft-mono-characters.svg" width="40%" align="middle" alt="Draft Mono character sheet"></a>
   <a href="gallery/draft-mono.webp"><img src="gallery/draft-mono.webp" width="58%" align="middle" alt="Draft Mono pen plot with Draft over 789"></a>
 </p>
 
 **Draft Proportional** · [Specimen](examples/draft-proportional-characters.svg) · [A6 plot](examples/draft-proportional-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="gallery/draft-proportional-tiles.webp">
@@ -40,12 +48,17 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   </a>
 </p>
 
+</details>
+
 <p>
   <a href="examples/draft-proportional-characters.svg"><img src="examples/draft-proportional-characters.svg" width="43.5%" align="middle" alt="Draft Proportional character sheet"></a>
   <a href="gallery/draft-proportional.webp"><img src="gallery/draft-proportional.webp" width="54.5%" align="middle" alt="Draft Proportional pen plot with Draft over 012"></a>
 </p>
 
 **Chesa Regular** · [Specimen](examples/chesa-regular-characters.svg) · [A6 plot](examples/chesa-regular-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="gallery/chesa-regular-tiles.webp">
@@ -56,12 +69,17 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   </a>
 </p>
 
+</details>
+
 <p>
   <a href="examples/chesa-regular-characters.svg"><img src="examples/chesa-regular-characters.svg" width="53.9%" align="middle" alt="Chesa Regular character sheet"></a>
   <a href="gallery/chesa-regular.webp"><img src="gallery/chesa-regular.webp" width="44.1%" align="middle" alt="Chesa Regular pen plot with Chesa over 123"></a>
 </p>
 
 **Chesa Serif** · [Specimen](examples/chesa-serif-characters.svg) · [A6 plot](examples/chesa-serif-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="gallery/chesa-serif-tiles.webp">
@@ -72,12 +90,17 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   </a>
 </p>
 
+</details>
+
 <p>
   <a href="examples/chesa-serif-characters.svg"><img src="examples/chesa-serif-characters.svg" width="53.9%" align="middle" alt="Chesa Serif character sheet"></a>
   <a href="gallery/chesa-serif.webp"><img src="gallery/chesa-serif.webp" width="44.1%" align="middle" alt="Chesa Serif pen plot with Chesa over 456"></a>
 </p>
 
 **Offgrid** · [Specimen](examples/offgrid-characters.svg) · [A6 plot](examples/offgrid-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="gallery/offgrid-tiles.webp">
@@ -88,12 +111,17 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   </a>
 </p>
 
+</details>
+
 <p>
   <a href="examples/offgrid-characters.svg"><img src="examples/offgrid-characters.svg" width="49.3%" align="middle" alt="Offgrid character sheet"></a>
   <a href="gallery/offgrid.webp"><img src="gallery/offgrid.webp" width="48.7%" align="middle" alt="Offgrid pen plot with Offgrid over 404"></a>
 </p>
 
 **Offgrid Thin Thin Regular** · [Specimen](examples/offgrid-thin-thin-regular-characters.svg) · [A6 plot](examples/offgrid-thin-thin-regular-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="gallery/offgrid-thin-thin-regular-tiles.webp">
@@ -104,12 +132,17 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   </a>
 </p>
 
+</details>
+
 <p>
   <a href="examples/offgrid-thin-thin-regular-characters.svg"><img src="examples/offgrid-thin-thin-regular-characters.svg" width="40.1%" align="middle" alt="Offgrid Thin Thin Regular character sheet"></a>
   <a href="gallery/offgrid-thin-thin-regular.webp"><img src="gallery/offgrid-thin-thin-regular.webp" width="57.9%" align="middle" alt="Offgrid Thin Thin Regular pen plot with Offgrid over 101"></a>
 </p>
 
 **Offgrid Thin Thin Wide** · [Specimen](examples/offgrid-thin-thin-wide-characters.svg) · [A6 plot](examples/offgrid-thin-thin-wide-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="gallery/offgrid-thin-thin-wide-tiles.webp">
@@ -120,12 +153,17 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
   </a>
 </p>
 
+</details>
+
 <p>
   <a href="examples/offgrid-thin-thin-wide-characters.svg"><img src="examples/offgrid-thin-thin-wide-characters.svg" width="40.6%" align="middle" alt="Offgrid Thin Thin Wide character sheet"></a>
   <a href="gallery/offgrid-thin-thin-wide.webp"><img src="gallery/offgrid-thin-thin-wide.webp" width="57.4%" align="middle" alt="Offgrid Thin Thin Wide pen plot with Offgrid over 202"></a>
 </p>
 
 **Offgrid Thin Thin Variable** · [Specimen](examples/offgrid-thin-thin-variable-characters.svg) · [A6 plot](examples/offgrid-thin-thin-variable-plot.svg) · [Compare widths](offgrid-thin-thin-specimen.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="gallery/offgrid-thin-thin-variable-tiles.webp">
@@ -135,6 +173,8 @@ Offgrid Thin Thin · [Regular](https://raw.githubusercontent.com/jahnDOTkoutrios
     </picture>
   </a>
 </p>
+
+</details>
 
 <p>
   <a href="examples/offgrid-thin-thin-variable-characters.svg"><img src="examples/offgrid-thin-thin-variable-characters.svg" width="39.7%" align="middle" alt="Offgrid Thin Thin Variable character sheet"></a>

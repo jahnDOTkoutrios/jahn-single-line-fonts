@@ -4,6 +4,9 @@
 
 **Draft Mono** · [Specimen](../specimen.svg) · [Pen plot](draft-mono.webp) · [A6 SVG](../examples/draft-mono-plot.svg)
 
+<details>
+<summary>Play specimen</summary>
+
 <p>
   <a href="draft-mono-tiles.webp">
     <picture>
@@ -13,7 +16,12 @@
   </a>
 </p>
 
+</details>
+
 **Draft Proportional** · [Specimen](../spacing.svg) · [Pen plot](draft-proportional.webp) · [A6 SVG](../examples/draft-proportional-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="draft-proportional-tiles.webp">
@@ -24,7 +32,12 @@
   </a>
 </p>
 
+</details>
+
 **Chesa Regular** · [Specimen](../chesa-specimen.svg) · [Pen plot](chesa-regular.webp) · [A6 SVG](../examples/chesa-regular-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="chesa-regular-tiles.webp">
@@ -35,7 +48,12 @@
   </a>
 </p>
 
+</details>
+
 **Chesa Serif** · [Specimen](../chesa-specimen.svg) · [Pen plot](chesa-serif.webp) · [A6 SVG](../examples/chesa-serif-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="chesa-serif-tiles.webp">
@@ -46,7 +64,12 @@
   </a>
 </p>
 
+</details>
+
 **Offgrid** · [Specimen](../offgrid-specimen.svg) · [Pen plot](offgrid.webp) · [A6 SVG](../examples/offgrid-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="offgrid-tiles.webp">
@@ -57,7 +80,12 @@
   </a>
 </p>
 
+</details>
+
 **Offgrid Thin Thin Regular** · [Specimen](../examples/offgrid-thin-thin-regular-characters.svg) · [Pen plot](offgrid-thin-thin-regular.webp) · [A6 SVG](../examples/offgrid-thin-thin-regular-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="offgrid-thin-thin-regular-tiles.webp">
@@ -68,7 +96,12 @@
   </a>
 </p>
 
+</details>
+
 **Offgrid Thin Thin Wide** · [Specimen](../examples/offgrid-thin-thin-wide-characters.svg) · [Pen plot](offgrid-thin-thin-wide.webp) · [A6 SVG](../examples/offgrid-thin-thin-wide-plot.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="offgrid-thin-thin-wide-tiles.webp">
@@ -79,7 +112,12 @@
   </a>
 </p>
 
+</details>
+
 **Offgrid Thin Thin Variable** · [Specimen](../examples/offgrid-thin-thin-variable-characters.svg) · [Pen plot](offgrid-thin-thin-variable.webp) · [A6 SVG](../examples/offgrid-thin-thin-variable-plot.svg) · [Compare widths](../offgrid-thin-thin-specimen.svg)
+
+<details>
+<summary>Play specimen</summary>
 
 <p>
   <a href="offgrid-thin-thin-variable-tiles.webp">
@@ -89,6 +127,8 @@
     </picture>
   </a>
 </p>
+
+</details>
 
 ## Offgrid in use
 
