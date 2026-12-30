@@ -1,7 +1,7 @@
 # Jahn Single Line Fonts
 
 <p>
-  <a href="https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/download/v2.7.0/Jahn-Single-Line-A6-Zoom.mp4">
+  <a href="https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/download/v2.7.0/Jahn-Single-Line-A6-Through.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="gallery/a6-zoom-still.webp">
       <img src="gallery/a6-zoom.webp" width="100%" alt="A continuous zoom through the paper grain of all eight A6 plots. Download the 4K film.">
@@ -14,7 +14,7 @@ Eight SVG fonts for pen plotters and vector lettering. **Work in progress** — 
 <details>
 <summary>Files</summary>
 
-**[All eight fonts (ZIP)](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [16 SVGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-SVGs.zip) · [Gallery](gallery/README.md) · [16 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [8 MP4s](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Tile-Loops.zip) · [Play together](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-All-Eight.mp4) · [A6 zoom (4K MP4)](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/download/v2.7.0/Jahn-Single-Line-A6-Zoom.mp4)
+**[All eight fonts (ZIP)](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Draft-Single-Line.zip)** · [16 SVGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-SVGs.zip) · [Gallery](gallery/README.md) · [16 PNGs](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Gallery.zip) · [8 MP4s](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-Tile-Loops.zip) · [Play together](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/latest/download/Jahn-Single-Line-All-Eight.mp4) · [A6 zoom (4K MP4)](https://github.com/jahnDOTkoutrios/jahn-single-line-fonts/releases/download/v2.7.0/Jahn-Single-Line-A6-Through.mp4)
 
 [Draft Mono](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line.svg) · [Draft Proportional](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Draft-Single-Line-Proportional-Original.svg) · [Chesa Regular](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Chesa-Regular.svg) · [Chesa Serif](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Chesa-Serif.svg) · [Offgrid](https://raw.githubusercontent.com/jahnDOTkoutrios/jahn-single-line-fonts/main/Offgrid.svg)
 
